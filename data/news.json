@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-19T23:41:17.336493+00:00",
+ "generated_at": "2026-12-20T03:11:39.802944+00:00",
  "date": "2026-12-20",
- "count": 423,
+ "count": 415,
  "sources": {
   "aljazeera": {
    "ok": true,
@@ -20,7 +20,7 @@
   },
   "skynews": {
    "ok": true,
-   "count": 62,
+   "count": 63,
    "error": null
   },
   "alarabiya": {
@@ -65,7 +65,7 @@
   },
   "syriatv": {
    "ok": true,
-   "count": 124,
+   "count": 64,
    "error": null
   },
   "alikhbariah": {
@@ -75,7 +75,7 @@
   },
   "halabtoday": {
    "ok": true,
-   "count": 10,
+   "count": 2,
    "error": null
   },
   "samatv": {
@@ -102,7 +102,7 @@
  "trending": [
   {
    "term": "سوريا",
-   "count": 27
+   "count": 23
   },
   {
    "term": "ترامب",
@@ -110,93 +110,141 @@
   },
   {
    "term": "آيزنكوت",
-   "count": 14
+   "count": 13
   },
   {
    "term": "إسرائيل",
    "count": 13
   },
   {
-   "term": "فرنسا",
+   "term": "ماذا",
    "count": 11
   },
   {
-   "term": "ماذا",
-   "count": 10
-  },
-  {
-   "term": "غزة",
-   "count": 10
-  },
-  {
    "term": "Kuwait",
+   "count": 11
+  },
+  {
+   "term": "فرنسا",
    "count": 10
   },
   {
-   "term": "السورية",
+   "term": "عام",
    "count": 9
   },
   {
-   "term": "KUNA",
-   "count": 9
-  },
-  {
-   "term": "كنيسة",
+   "term": "الحوثيين",
    "count": 8
   },
   {
-   "term": "هجوم",
+   "term": "التحالف",
+   "count": 8
+  },
+  {
+   "term": "المتحدة",
+   "count": 8
+  },
+  {
+   "term": "KUNA",
    "count": 8
   }
  ],
  "highlights": [
   {
-   "title": "الأردن يعلن قرب تنفيذ أحكام الإعدام في قضية هجوم كنيسة الكرك",
-   "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B9%D9%84%D9%86-%D9%82%D8%B1%D8%A8-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D9%83",
-   "source": "تلفزيون سوريا",
-   "category": "سياسة"
-  },
-  {
-   "title": "محمد بن زايد يجري اتصالا مع آيزنكوت",
-   "link": "https://rtarabic.com/middle_east/1865643-/",
-   "source": "RT عربي",
-   "category": "سياسة"
-  },
-  {
-   "title": "الكرامة يعزز صدارته للدوري السوري رغم التعادل مع دمشق الأهلي",
-   "link": "https://alikhbariah.com/%d8%a7%d9%84%d9%83%d8%b1%d8%a7%d9%85%d8%a9-%d9%8a%d8%b9%d8%b2%d8%b2-%d8%b5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d9%84%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%b3%d9%88%d8%b1%d9%8a-%d8%b1%d8%ba%d9%85/",
-   "source": "الإخبارية السورية",
-   "category": "رياضة"
-  },
-  {
-   "title": "ميلانيا ترامب تتهم نائبا جمهوريا بالكذب بشأن ملفات إبستين",
-   "link": "https://rtarabic.com/world/1865655-/",
-   "source": "RT عربي",
-   "category": "عام"
-  },
-  {
-   "title": "ميلانيا ترمب تطالب نائباً جمهوريا بالاعتذار بشأن تصريحات متعلقة بقضية إبستين",
-   "link": "https://aawsat.com/node/5354728",
-   "source": "الشرق الأوسط",
-   "category": "عام"
-  },
-  {
-   "title": "رغم النقص.. رافينيا يقود برشلونة لعبور سوسيداد",
-   "link": "https://www.skynewsarabia.com/sport/1912401-%D8%B1%D8%BA%D9%85-%D8%A7%D9%84%D9%86%D9%82%D8%B5-%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D9%8A%D8%A7-%D9%8A%D9%82%D9%88%D8%AF-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%84%D8%B9%D8%A8%D9%88%D8%B1-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF",
+   "title": "لأول مرة في التاريخ.. تركيب جهاز لتنظيم ضربات قلب شمبانزي",
+   "link": "https://www.skynewsarabia.com/technology/1912414-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%AC%D9%87%D8%A7%D8%B2-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%82%D9%84%D8%A8-%D8%B4%D9%85%D8%A8%D8%A7%D9%86%D8%B2%D9%8A",
    "source": "سكاي نيوز عربية",
+   "category": "عام"
+  },
+  {
+   "title": "استراتيجية جديدة تحد من سرطان نخاع العظم",
+   "link": "https://rtarabic.com/health/1864871-/",
+   "source": "RT عربي",
+   "category": "صحة"
+  },
+  {
+   "title": "\"ديدان القضيب\" تعيد رسم شجرة الحياة وتكشف أسرارا عن التطور",
+   "link": "https://rtarabic.com/news/1865165/",
+   "source": "RT عربي",
+   "category": "عام"
+  },
+  {
+   "title": "الدول الغربية تقوم بإعادة هيكلة جذرية لأجهزتها الاستخباراتية",
+   "link": "https://rtarabic.com/press/1864403-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D9%82%D9%88%D9%85-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%87%D9%8A%D9%83%D9%84%D8%A9-%D8%AC%D8%B0%D8%B1%D9%8A%D8%A9-%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9/",
+   "source": "RT عربي",
+   "category": "أمن وصراعات"
+  },
+  {
+   "title": "توتر شديد في مولدوفا",
+   "link": "https://rtarabic.com/press/1864003-%D8%AA%D9%88%D8%AA%D8%B1-%D8%B4%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D9%85%D9%88%D9%84%D8%AF%D9%88%D9%81%D8%A7/",
+   "source": "RT عربي",
+   "category": "سياسة"
+  },
+  {
+   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "source": "Al Jazeera English",
+   "category": "أمن وصراعات"
+  },
+  {
+   "title": "وزير الإعلام اللبناني: الجيش حريص على تجنب إراقة الدماء",
+   "link": "https://www.skynewsarabia.com/middle-east/1912412-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%AD%D8%B1%D9%8A%D8%B5-%D8%AA%D8%AC%D9%86%D8%A8-%D8%A5%D8%B1%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%A1",
+   "source": "سكاي نيوز عربية",
+   "category": "سياسة"
+  },
+  {
+   "title": "فريق الكرامة يتغلب على الحرية ويواصل انتصاراته في الدوري السوري لكرة السلة",
+   "link": "https://www.syria.tv/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D9%8A%D8%AA%D8%BA%D9%84%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9-%D9%88%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A9",
+   "source": "تلفزيون سوريا",
    "category": "رياضة"
+  },
+  {
+   "title": "13 year old Iranian girl invades pitch to hug favourite player",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "source": "Al Jazeera English",
+   "category": "رياضة"
+  },
+  {
+   "title": "الموارد المائية تتابع أعمال إعادة تأهيل جسري أبو حنايا والإمام في حلب",
+   "link": "https://alikhbariah.com/%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d9%85%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d8%aa%d8%a7%d8%a8%d8%b9-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-%d8%aa%d8%a3%d9%87/",
+   "source": "الإخبارية السورية",
+   "category": "ثقافة ومجتمع"
+  },
+  {
+   "title": "زلزال بقوة 5.7 درجة يضرب محافظة فان شرقي تركيا",
+   "link": "https://aawsat.com/node/5354743",
+   "source": "الشرق الأوسط",
+   "category": "مناخ وبيئة"
+  },
+  {
+   "title": "زلزال بقوة 5.7 درجة يضرب محافظة شرقي تركيا",
+   "link": "https://www.skynewsarabia.com/world/1912406-%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-5-7-%D8%AF%D8%B1%D8%AC%D8%A9-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+   "source": "سكاي نيوز عربية",
+   "category": "مناخ وبيئة"
+  },
+  {
+   "title": "«التحالف» ينفي مزاعم الحوثيين بطلب إخلاء مدارس في اليمن",
+   "link": "https://aawsat.com/node/5354742",
+   "source": "الشرق الأوسط",
+   "category": "صحة"
+  },
+  {
+   "title": "نانسي عجرم تغني مع ابنتها إيلا على مسرح بيروت في أمسية ميلادية",
+   "link": "https://rtarabic.com/culture/1865661-%D9%86%D8%A7%D9%86%D8%B3%D9%8A-%D8%B9%D8%AC%D8%B1%D9%85-%D8%AA%D8%BA%D9%86%D9%8A-%D9%85%D8%B9-%D8%A7%D8%A8%D9%86%D8%AA%D9%87%D8%A7-%D8%A5%D9%8A%D9%84%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%B1%D8%AD-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%81%D9%8A-%D8%A3%D9%85%D8%B3%D9%8A%D8%A9-%D9%85%D9%8A%D9%84%D8%A7%D8%AF%D9%8A%D8%A9/",
+   "source": "RT عربي",
+   "category": "ثقافة ومجتمع"
+  },
+  {
+   "title": "Why has Nigeria’s national power grid crashed again?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+   "source": "Al Jazeera English",
+   "category": "اقتصاد"
   },
   {
    "title": "الحوثيون يهددون الموانئ السعودية.. ما الذي قد تخسره مصر والخليج؟",
    "link": "https://rtarabic.com/middle_east/1865656-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%86%D8%A6-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D9%82%D8%AF-%D8%AA%D8%AE%D8%B3%D8%B1%D9%87-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC/",
    "source": "RT عربي",
    "category": "اقتصاد"
-  },
-  {
-   "title": "إعدام المدانين بهجوم كنيسة الكرك وذويهم يتبرأون من الجثامين",
-   "link": "https://www.skynewsarabia.com/middle-east/1912399-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AF%D8%A7%D9%86%D9%8A%D9%86-%D8%A8%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D9%83-%D9%88%D8%B0%D9%88%D9%8A%D9%87%D9%85-%D9%8A%D8%AA%D8%A8%D8%B1%D8%A3%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D8%AB%D8%A7%D9%85%D9%8A%D9%86",
-   "source": "سكاي نيوز عربية",
-   "category": "أمن وصراعات"
   },
   {
    "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
@@ -209,58 +257,710 @@
    "link": "https://rtarabic.com/culture/1865657-%D8%AC%D9%8A%D9%87%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D8%B4%D8%B1%D8%AC%D9%8A-%D8%AA%D9%86%D9%81%D9%8A-%D8%A8%D9%84%D9%88%D8%BA-%D8%A7%D9%84%D8%A3%D8%B1%D8%A8%D8%B9%D9%8A%D9%86-%D9%88%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%BA%D9%88%D8%BA%D9%84-%D8%A8%D8%AA%D8%B5%D8%AD%D9%8A%D8%AD-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D9%85%D9%8A%D9%84%D8%A7%D8%AF%D9%87%D8%A7/",
    "source": "RT عربي",
    "category": "تقنية"
-  },
-  {
-   "title": "إدارة ترامب تواجه انتقادات في الكونغرس بسبب خطة لشحن أسلحة بقيمة 6 مليارات دولار إلى إسرائيل",
-   "link": "https://www.bbc.com/arabic/articles/cmwy5y06dw49o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC عربي",
-   "category": "اقتصاد"
-  },
-  {
-   "title": "التحالف العربي يعلن اعتراض صاروخ كروز ومسيرة باتجاه الرياض",
-   "link": "https://rtarabic.com/middle_east/1865636-/",
-   "source": "RT عربي",
-   "category": "أمن وصراعات"
-  },
-  {
-   "title": "زلزال بقوة 5.3 درجة يضرب تركيا قرب الحدود مع أرمينيا",
-   "link": "https://rtarabic.com/world/1865652-/",
-   "source": "RT عربي",
-   "category": "مناخ وبيئة"
-  },
-  {
-   "title": "السلطات اليابانية تحذّر السكان من خطر وقوع زلازل كبرى جديدة",
-   "link": "https://arabic.euronews.com/2026/12/19/japan-warns-residents-new-major-earthquakes-risk",
-   "source": "يورونيوز عربي",
-   "category": "مناخ وبيئة"
-  },
-  {
-   "title": "مدرب توتنهام: لم نستحق الخسارة أمام ليفربول... والحكم حرمنا «ضربة جزاء»",
-   "link": "https://aawsat.com/node/5354707",
-   "source": "الشرق الأوسط",
-   "category": "ثقافة ومجتمع"
-  },
-  {
-   "title": "من تعزيز صحة القلب إلى السيطرة على السكر... فوائد صحية لتناول الشوفان",
-   "link": "https://aawsat.com/node/5354676",
-   "source": "الشرق الأوسط",
-   "category": "صحة"
-  },
-  {
-   "title": "التحالف باليمن: \"التعامل\" مع ثلاث سفن في ميناء رأس عيسى الخاضع لسيطرة الحوثيين",
-   "link": "https://arabic.cnn.com/middle-east/article/2026/12/19/coalition-in-yemen-targets-three-ships-houthi-controlled-port-of-ras-issa",
-   "source": "CNN بالعربية",
-   "category": "ثقافة ومجتمع"
-  },
-  {
-   "title": "بعد وفاة طالبة.. ما اضطراب \"فرط الحركة\" الذي أثار جدلا بمصر؟",
-   "link": "https://www.skynewsarabia.com/technology/1912356-%D9%88%D9%81%D8%A7%D8%A9-%D8%B7%D8%A7%D9%84%D8%A8%D8%A9-%D8%A7%D8%B6%D8%B7%D8%B1%D8%A7%D8%A8-%D9%81%D8%B1%D8%B7-%D8%A7%D9%84%D8%AD%D8%B1%D9%83%D8%A9-%D8%A3%D8%AB%D8%A7%D8%B1-%D8%AC%D8%AF%D9%84%D8%A7-%D8%A8%D9%85%D8%B5%D8%B1",
-   "source": "سكاي نيوز عربية",
-   "category": "صحة"
   }
  ],
  "ai_summary": null,
  "items": [
+  {
+   "title": "لأول مرة في التاريخ.. تركيب جهاز لتنظيم ضربات قلب شمبانزي",
+   "link": "https://www.skynewsarabia.com/technology/1912414-%D9%84%D8%A3%D9%88%D9%84-%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D8%AC%D9%87%D8%A7%D8%B2-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B6%D8%B1%D8%A8%D8%A7%D8%AA-%D9%82%D9%84%D8%A8-%D8%B4%D9%85%D8%A8%D8%A7%D9%86%D8%B2%D9%8A",
+   "summary": "أصبح \"روجر\" الذي يبلغ من العمر 35 عاما ويعيش في محمية بولاية فلوريدا، أول شمبانزي في التاريخ يخضع لعملية تركيب جهاز لتنظيم ضربات القلب.",
+   "published": "2026-12-20T03:06:18+00:00",
+   "source": "سكاي نيوز عربية",
+   "sourceId": "skynews",
+   "lang": "ar",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912413/95/53/1-1912413.jpg",
+   "countries": [
+    "تركيا"
+   ],
+   "category": "عام",
+   "id": "f6a2a546376b"
+  },
+  {
+   "title": "استراتيجية جديدة تحد من سرطان نخاع العظم",
+   "link": "https://rtarabic.com/health/1864871-/",
+   "summary": "كشفت دراسة جديدة أن إضافة دواء رابع إلى علاج مرضى الورم النقوي المتعدد أحد أنواع سرطانات الدم التي تصيب نخاع العظم، قد تساعد على تحقيق نتائج أفضل.",
+   "published": "2026-12-20T02:52:04+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b23dce2423604216435f79f.jpg",
+   "countries": [],
+   "category": "صحة",
+   "id": "52e3cc37112a"
+  },
+  {
+   "title": "\"ديدان القضيب\" تعيد رسم شجرة الحياة وتكشف أسرارا عن التطور",
+   "link": "https://rtarabic.com/news/1865165/",
+   "summary": "وجد الباحثون أن نوعين من الديدان البحرية حافظا على قدر كبير من خصائصهما الوراثية منذ أكثر من 500 مليون سنة، رغم التحولات التطورية التي شهدتها الكائنات الحية خلال هذه الحقبة.",
+   "published": "2026-12-20T02:51:25+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b24fea84c59b7735d1db789.jpg",
+   "countries": [],
+   "category": "عام",
+   "id": "f72db6b64f5e"
+  },
+  {
+   "title": "سبب ازدياد تسوس الأسنان وتغير لونها إلى الداكن مع الكبر",
+   "link": "https://rtarabic.com/technology/1865056-%D8%B3%D8%A8%D8%A8-%D8%A7%D8%B2%D8%AF%D9%8A%D8%A7%D8%AF-%D8%AA%D8%B3%D9%88%D8%B3-%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86-%D9%88%D8%AA%D8%BA%D9%8A%D8%B1-%D9%84%D9%88%D9%86%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D8%A7%D9%83%D9%86-%D9%85%D8%B9-%D8%A7%D9%84%D8%AA%D9%82%D8%AF%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B3%D9%86/",
+   "summary": "أشار باحثو جامعة نوفغورود الروسية إلى أنه مع التقدم في السن تصبح الأسنان أغمق لونا وأكثر عرضة للتسوس وقد يعود ذلك إلى تغيرات في بنيتها المعدنية.",
+   "published": "2026-12-20T02:50:56+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b2502a4423604310f20db41.jpg",
+   "countries": [
+    "اليمن",
+    "روسيا"
+   ],
+   "category": "عام",
+   "id": "969f5dc1a5da"
+  },
+  {
+   "title": "بوتين يريد صفقة، زيلينسكي- لا.. ما الحل؟",
+   "link": "https://rtarabic.com/press/1864836-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%8A%D8%B1%D9%8A%D8%AF-%D8%B5%D9%81%D9%82%D8%A9-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A-%D9%84%D8%A7-%D9%85%D8%A7-%D8%A7%D9%84%D8%AD%D9%84/",
+   "summary": "عن معنى تجاهل ذِكر أوكرانيا في بيان مجموعة العشرين، كتب دميتري بوبوف، في \"موسكوفسكي كومسوموليتس\":",
+   "published": "2026-12-20T02:49:30+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b23cc8542360420a0479430.png",
+   "countries": [
+    "روسيا",
+    "أوكرانيا"
+   ],
+   "category": "عام",
+   "id": "47bdb5823f35"
+  },
+  {
+   "title": "الصواريخ، يا تركيا، ليست طماطم!",
+   "link": "https://rtarabic.com/press/1864826-%D8%A7%D9%84%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-%D9%8A%D8%A7-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D9%84%D9%8A%D8%B3%D8%AA-%D8%B7%D9%85%D8%A7%D8%B7%D9%85/",
+   "summary": "عن مصير صواريخ إس-400 الروسية بعد تخلي تركيا عنها، كتب الباحث في الشؤون التركية، ألكسندر سفارانتس، في \"أوراسيا ديلي\":",
+   "published": "2026-12-20T02:48:45+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b23c5ad42360420a0479427.png",
+   "countries": [
+    "تركيا",
+    "روسيا"
+   ],
+   "category": "عام",
+   "id": "eb399d90ff1c"
+  },
+  {
+   "title": "الدول الغربية تقوم بإعادة هيكلة جذرية لأجهزتها الاستخباراتية",
+   "link": "https://rtarabic.com/press/1864403-%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AA%D9%82%D9%88%D9%85-%D8%A8%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D9%87%D9%8A%D9%83%D9%84%D8%A9-%D8%AC%D8%B0%D8%B1%D9%8A%D8%A9-%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A%D8%A9/",
+   "summary": "عن فقدان المتحمّسين للحرب ضد روسيا الثقة بالولايات المتحدة، كتبت كسينيا ماكوشنيكوفا، في \"إزفيستيا\":",
+   "published": "2026-12-20T02:48:21+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b227472423604049b19cac6.png",
+   "countries": [
+    "الولايات المتحدة",
+    "روسيا"
+   ],
+   "category": "أمن وصراعات",
+   "id": "f12cda7731fa"
+  },
+  {
+   "title": "توتر شديد في مولدوفا",
+   "link": "https://rtarabic.com/press/1864003-%D8%AA%D9%88%D8%AA%D8%B1-%D8%B4%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D9%85%D9%88%D9%84%D8%AF%D9%88%D9%81%D8%A7/",
+   "summary": "عن احتمال التغيير في العلاقات بين كيشيناو وتيراسبول بعد انتخابات بريدنيستروفيه، كتب أرتيوم بيرتشون، في \"إزفيستيا\":",
+   "published": "2026-12-20T02:47:54+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b212ab24c59b741d258556a.png",
+   "countries": [],
+   "category": "سياسة",
+   "id": "b5138151ccdc"
+  },
+  {
+   "title": "ترامب يمتدح بوتين وينتقد زيلينسكي",
+   "link": "https://rtarabic.com/press/1864397-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%8A%D9%85%D8%AA%D8%AF%D8%AD-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D9%88%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A/",
+   "summary": "عن إشادة ترامب ببوتين وانتقاده زيلينسكي في قمة مجموعة العشرين، كتب غليب إيفانوف، في \"أرغومينتي إي فاكتي\":",
+   "published": "2026-12-20T02:47:31+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b22726c4c59b74a5a19f394.png",
+   "countries": [
+    "الولايات المتحدة",
+    "روسيا",
+    "أوكرانيا"
+   ],
+   "category": "سياسة",
+   "id": "5f9c17002143"
+  },
+  {
+   "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+   "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+   "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+   "published": "2026-12-20T02:47:23+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "ليبيا",
+    "الولايات المتحدة"
+   ],
+   "category": "أمن وصراعات",
+   "id": "088a74167189"
+  },
+  {
+   "title": "وزير الإعلام اللبناني: الجيش حريص على تجنب إراقة الدماء",
+   "link": "https://www.skynewsarabia.com/middle-east/1912412-%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%AD%D8%B1%D9%8A%D8%B5-%D8%AA%D8%AC%D9%86%D8%A8-%D8%A5%D8%B1%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%AF%D9%85%D8%A7%D8%A1",
+   "summary": "أكد وزير الإعلام اللبناني بول مرقص أن القوى الأمنية وفي مقدمتها الجيش، حريصة على تجنب إراقة الدماء، وسط اضطرابات داخلية يشهدها لبنان حاليا.",
+   "published": "2026-12-20T02:27:56+00:00",
+   "source": "سكاي نيوز عربية",
+   "sourceId": "skynews",
+   "lang": "ar",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912411/95/53/1-1912411.jpg",
+   "countries": [
+    "لبنان"
+   ],
+   "category": "سياسة",
+   "id": "f3d71d914a8d"
+  },
+  {
+   "title": "Thousands join Israel’s biggest protest yet against new government",
+   "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
+   "summary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+   "published": "2026-12-20T02:13:56+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "الكيان المحتل"
+   ],
+   "category": "سياسة",
+   "id": "c47e097eaef9"
+  },
+  {
+   "title": "إتلاف الأدلة والمقابر الجماعية.. أبرز التحديات لكشف مصير المفقودين",
+   "link": "https://alikhbariah.com/%d8%a5%d8%aa%d9%84%d8%a7%d9%81-%d8%a7%d9%84%d8%a3%d8%af%d9%84%d8%a9-%d9%88%d8%a7%d9%84%d9%85%d9%82%d8%a7%d8%a8%d8%b1-%d8%a7%d9%84%d8%ac%d9%85%d8%a7%d8%b9%d9%8a%d8%a9-%d8%a3%d8%a8%d8%b1%d8%b2-%d8%a7/",
+   "summary": "قالت عضو مجلس الشعب نور عربو: إن توثيق المفقودين والمغيبين ومحاسبة المسؤولين عن جرائم الاختفاء القسري يواجهان تحديات معقدة في مقدمتها تعمد النظام البائد إتلاف الأدلة وإخفاء الجثامين في المقابر الجماعية بطرق أدت إلى ضياع جزء كبير من الأدلة وتعقيد إجراءات التوثيق. وأوضحت عربو في لقاء على شاشة الإخبارية السبت 19 كانون…",
+   "published": "2026-12-20T02:00:56+00:00",
+   "source": "الإخبارية السورية",
+   "sourceId": "alikhbariah",
+   "lang": "ar",
+   "image": "",
+   "countries": [],
+   "category": "عام",
+   "id": "392dccde3604"
+  },
+  {
+   "title": "فريق الكرامة يتغلب على الحرية ويواصل انتصاراته في الدوري السوري لكرة السلة",
+   "link": "https://www.syria.tv/%D9%81%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D8%A7%D9%85%D8%A9-%D9%8A%D8%AA%D8%BA%D9%84%D8%A8-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9-%D9%88%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA%D9%87-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A9",
+   "summary": "حقق الكرامة انتصاره الرابع توالياً في الدوري السوري لكرة السلة، بفوزه على الحرية بنتيجة 83-73، ليرفع رصيده إلى 10 نقاط في المركز الثالث.",
+   "published": "2026-12-20T01:54:48+00:00",
+   "source": "تلفزيون سوريا",
+   "sourceId": "syriatv",
+   "lang": "ar",
+   "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-01/611680823_1349881220486176_7116667165817360391_n.jpg?itok=dR6b_C0B",
+   "countries": [
+    "سوريا"
+   ],
+   "category": "رياضة",
+   "id": "b7bb29c7591b"
+  },
+  {
+   "title": "13 year old Iranian girl invades pitch to hug favourite player",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
+   "summary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+   "published": "2026-12-20T01:41:09+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "إيران"
+   ],
+   "category": "رياضة",
+   "id": "bf72545523cf"
+  },
+  {
+   "title": "إدارة ترامب تبدأ الاستعدادات لطرد آلاف الصوماليين",
+   "link": "https://www.skynewsarabia.com/world/1912409-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%B7%D8%B1%D8%AF-%D8%A2%D9%84%D8%A7%D9%81-%D8%A7%D9%84%D8%B5%D9%88%D9%85%D8%A7%D9%84%D9%8A%D9%8A%D9%86",
+   "summary": "بدأت إدارة الهجرة والجمارك الأميركية بالفعل الاستعدادات لاعتقال آلاف اللاجئين الصوماليين غير الحاصلين على الإقامة الدائمة تمهيدا لطردهم، حسبما قال مسؤولان لشبكة \"سي بي إس نيوز\"، السبت.",
+   "published": "2026-12-20T01:30:16+00:00",
+   "source": "سكاي نيوز عربية",
+   "sourceId": "skynews",
+   "lang": "ar",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912410/95/53/1-1912410.jpg",
+   "countries": [
+    "الولايات المتحدة"
+   ],
+   "category": "سياسة",
+   "id": "7d20073a54b4"
+  },
+  {
+   "title": "زعيم كوريا الشمالية يحدد توجهات بلاده السياسية خلال اجتماع الحزب الحاكم",
+   "link": "https://aawsat.com/node/5354744",
+   "summary": "ألقى الزعيم الكوري الشمالي، كيم جونغ أون، خلال اجتماع حزبي «خطاباً مهماً» حدد فيه التوجهات السياسية للبلاد للعام المقبل، وفق ما ذكرت وسائل إعلام رسمية.",
+   "published": "2026-12-20T01:26:52+00:00",
+   "source": "الشرق الأوسط",
+   "sourceId": "aawsat",
+   "lang": "ar",
+   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918707.jpeg.webp?VersionId=cNHMvlqn3JK50F24nXP3oxjnSwQUTVn7",
+   "countries": [],
+   "category": "عام",
+   "id": "9aaa119f01e3"
+  },
+  {
+   "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+   "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
+   "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+   "published": "2026-12-20T01:15:27+00:00",
+   "source": "BBC World",
+   "sourceId": "bbcworld",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
+   "countries": [],
+   "category": "عام",
+   "id": "18bae7225ab6"
+  },
+  {
+   "title": "Why are US servicemen leaving the military?",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "summary": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+   "published": "2026-12-20T01:12:41+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "إيران"
+   ],
+   "category": "أمن وصراعات",
+   "id": "14483fc7981a"
+  },
+  {
+   "title": "الموارد المائية تتابع أعمال إعادة تأهيل جسري أبو حنايا والإمام في حلب",
+   "link": "https://alikhbariah.com/%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b1%d8%af-%d8%a7%d9%84%d9%85%d8%a7%d8%a6%d9%8a%d8%a9-%d8%aa%d8%aa%d8%a7%d8%a8%d8%b9-%d8%a3%d8%b9%d9%85%d8%a7%d9%84-%d8%a5%d8%b9%d8%a7%d8%af%d8%a9-%d8%aa%d8%a3%d9%87/",
+   "summary": "أجرى المدير العام للهيئة العامة للموارد المائية أحمد الكوان السبت 19 كانون الأول جولة ميدانية إلى جسري أبو حنايا والإمام في محافظة حلب، للاطلاع على سير أعمال إعادة التأهيل ومتابعة مراحل التنفيذ. ورافق الكوان خلال الجولة مدير الموارد المائية في حلب عبد الجليل الطاهر ومدير الشؤون الفنية في الهيئة عبد الكريم منصور بحسب…",
+   "published": "2026-12-20T01:00:06+00:00",
+   "source": "الإخبارية السورية",
+   "sourceId": "alikhbariah",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "سوريا"
+   ],
+   "category": "ثقافة ومجتمع",
+   "id": "29c3db1e7ff1"
+  },
+  {
+   "title": "Iraqi militias protest government disarmament order",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+   "summary": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+   "published": "2026-12-20T01:00:05+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "العراق",
+    "لبنان"
+   ],
+   "category": "سياسة",
+   "id": "e703c06c965b"
+  },
+  {
+   "title": "Jordan to execute three men for deadly church attack, state media say",
+   "link": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss",
+   "summary": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+   "published": "2026-12-20T00:54:42+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "الأردن"
+   ],
+   "category": "أمن وصراعات",
+   "id": "576406a26372"
+  },
+  {
+   "title": "زلزال بقوة 5.7 درجة يضرب محافظة فان شرقي تركيا",
+   "link": "https://aawsat.com/node/5354743",
+   "summary": "ضرب زلزال قوي بلغت شدته 5.7 درجة منطقة مرادية بمحافظة فان شرقي تركيا، في وقت مبكر من اليوم (الأحد)، وفقاً لرئاسة إدارة الكوارث والطوارئ في تركيا.",
+   "published": "2026-12-20T00:52:01+00:00",
+   "source": "الشرق الأوسط",
+   "sourceId": "aawsat",
+   "lang": "ar",
+   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918706.png.webp?VersionId=TaqAE5tTpm1XiAUuuBQcGyMhOYXRb9IQ",
+   "countries": [
+    "تركيا"
+   ],
+   "category": "مناخ وبيئة",
+   "id": "21ba45788140"
+  },
+  {
+   "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss",
+   "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+   "published": "2026-12-20T00:49:44+00:00",
+   "source": "BBC World",
+   "sourceId": "bbcworld",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a72/live/442608a0-faf9-11f1-857b-116d6e26972c.png",
+   "countries": [],
+   "category": "عام",
+   "id": "fb35042ad328"
+  },
+  {
+   "title": "اشتباه بضلوع روسيا في انفجارات صربيا المدمرة",
+   "link": "https://www.skynewsarabia.com/world/1912408-%D8%A7%D8%B4%D8%AA%D8%A8%D8%A7%D9%87-%D8%A8%D8%B6%D9%84%D9%88%D8%B9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B5%D8%B1%D8%A8%D9%8A%D8%A7-%D8%A7%D9%84%D9%85%D8%AF%D9%85%D8%B1%D8%A9",
+   "summary": "تشتبه الإدارة الأميركية في ضلوع روسيا بالانفجارات المدمرة التي أوقعت 16 قتيلا في صربيا الأسبوع الماضي، حسبما أفادت صحيفة \"نيويورك تايمز\" الأميركية نقلا عن مسؤولين مطلعين.",
+   "published": "2026-12-20T00:48:26+00:00",
+   "source": "سكاي نيوز عربية",
+   "sourceId": "skynews",
+   "lang": "ar",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912407/95/53/1-1912407.JPG",
+   "countries": [
+    "الولايات المتحدة",
+    "روسيا"
+   ],
+   "category": "أمن وصراعات",
+   "id": "e6bceac79642"
+  },
+  {
+   "title": "بوشيلين: محاولات الغرب حصار كالينينغراد قد تقود إلى حرب مع قوة نووية",
+   "link": "https://rtarabic.com/world/1865668-%D8%A8%D9%88%D8%B4%D9%8A%D9%84%D9%8A%D9%86-%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%BA%D8%B1%D8%A8-%D8%AD%D8%B5%D8%A7%D8%B1-%D9%83%D8%A7%D9%84%D9%8A%D9%86%D9%8A%D9%86%D8%BA%D8%B1%D8%A7%D8%AF-%D9%82%D8%AF-%D8%AA%D9%82%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D8%AD%D8%B1%D8%A8-%D9%85%D8%B9-%D9%82%D9%88%D8%A9-%D9%86%D9%88%D9%88%D9%8A%D8%A9/",
+   "summary": "قال رئيس \"جمهورية دونيتسك الشعبية\" دينيس بوشيلين إن قطع خطوط الإمداد عن إقليم كالينينغراد الروسي قد يدفع الغرب إلى حرب مع روسيا القوة النووية.",
+   "published": "2026-12-20T00:47:47+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b2725274236040f8f24d5e8.jpg",
+   "countries": [
+    "روسيا"
+   ],
+   "category": "سياسة",
+   "id": "e698cbf4ad35"
+  },
+  {
+   "title": "\"تايمز\" تدرج صورة بوتين ضمن أبرز صور عام 2026",
+   "link": "https://rtarabic.com/world/1865663-/",
+   "summary": "أدرجت صحيفة \"تايمز\" البريطانية صورة للرئيس الروسي فلاديمير بوتين، التقطت خلال قمة منتدى التعاون الاقتصادي لآسيا والمحيط الهادئ \"أبيك\"، ضمن أبرز صور عام 2026.",
+   "published": "2026-12-20T00:39:29+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b271e83423604133a3eb6bc.jpg",
+   "countries": [
+    "روسيا",
+    "بريطانيا"
+   ],
+   "category": "سياسة",
+   "id": "471d924822d1"
+  },
+  {
+   "title": "التحالف ينفي طلب إخلاء مدارس في مناطق سيطرة الحوثيين",
+   "link": "https://rtarabic.com/middle_east/1865665-/",
+   "summary": "نفى تحالف دعم الشرعية في اليمن مزاعم جماعة الحوثيين بشأن إصدار تحذيرات بإخلاء عدد من المدارس في المناطق الخاضعة لسيطرتها تمهيدا لاستهدافها.",
+   "published": "2026-12-20T00:39:15+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b2722b14c59b73b731fd392.jpeg",
+   "countries": [
+    "اليمن",
+    "سوريا"
+   ],
+   "category": "عام",
+   "id": "2ce7f3ef5d86"
+  },
+  {
+   "title": "زلزال بقوة 5.7 درجة يضرب محافظة شرقي تركيا",
+   "link": "https://www.skynewsarabia.com/world/1912406-%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-5-7-%D8%AF%D8%B1%D8%AC%D8%A9-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D8%B4%D8%B1%D9%82%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+   "summary": "ضرب زلزال بلغت قوته 5.7 درجة محافظة فان شرقي تركيا، في الساعات الأولى من صباح الأحد، وفقا لإدارة الكوارث والطوارئ المحلية.",
+   "published": "2026-12-20T00:34:26+00:00",
+   "source": "سكاي نيوز عربية",
+   "sourceId": "skynews",
+   "lang": "ar",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912405/95/53/1-1912405.jpg",
+   "countries": [
+    "تركيا"
+   ],
+   "category": "مناخ وبيئة",
+   "id": "fc6ce6b0c550"
+  },
+  {
+   "title": "بعد صدامات تل أبيب.. نتنياهو يهاجم غولان ويصفه بالفاشي والدكتاتور",
+   "link": "https://rtarabic.com/world/1865667-%D8%A8%D8%B9%D8%AF-%D8%B5%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D9%84-%D8%A3%D8%A8%D9%8A%D8%A8-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%BA%D9%88%D9%84%D8%A7%D9%86-%D9%88%D9%8A%D8%B5%D9%81%D9%87-%D8%A8%D8%A7%D9%84%D9%81%D8%A7%D8%B4%D9%8A-%D9%88%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D8%A7%D8%AA%D9%88%D8%B1/",
+   "summary": "شنّ زعيم المعارضة الإسرائيلية بنيامين نتنياهو هجوما حادا على وزير الأمن الداخلي يائير غولان، متهما إياه بالمسؤولية عن \"عنف الشرطة\" ضد متظاهرين في تل أبيب مساء السبت.",
+   "published": "2026-12-20T00:32:53+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b27237b4236040af668af71.jpg",
+   "countries": [
+    "الكيان المحتل"
+   ],
+   "category": "سياسة",
+   "id": "5a1af9e4912e"
+  },
+  {
+   "title": "بورنهام يطالب حكومته بوقف انتقاد الملك تشارلز الثالث",
+   "link": "https://rtarabic.com/world/1865666-burnham-demands-his-government-stop-criticizing-king-charles/",
+   "summary": "طالب رئيس الوزراء البريطاني آندي بورنهام أعضاء حكومته بوقف الانتقادات الموجهة إلى الملك تشارلز الثالث، بعدما أبدى قصر باكنغهام تحفظات على إصلاح برلماني مقترح.",
+   "published": "2026-12-20T00:30:38+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b27233d42360411893b578b.jpg",
+   "countries": [
+    "بريطانيا"
+   ],
+   "category": "سياسة",
+   "id": "8ec326b2a095"
+  },
+  {
+   "title": "«التحالف» ينفي مزاعم الحوثيين بطلب إخلاء مدارس في اليمن",
+   "link": "https://aawsat.com/node/5354742",
+   "summary": "نفى المتحدث الرسمي باسم قوات تحالف دعم الشرعية، صحة المزاعم التي تروج لها المليشيا الحوثية بشأن إصدار التحالف بياناً تحذيرياً يطلب إخلاء عدد من المدارس.",
+   "published": "2026-12-20T00:27:49+00:00",
+   "source": "الشرق الأوسط",
+   "sourceId": "aawsat",
+   "lang": "ar",
+   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918705.jpeg.webp?VersionId=X49PplBmEEaZgvb1eApCRa7T.38joxjM",
+   "countries": [
+    "اليمن",
+    "سوريا"
+   ],
+   "category": "صحة",
+   "id": "802644991fd5"
+  },
+  {
+   "title": "زلزال بقوة 5.7 درجات يضرب ولاية وان شرقي تركيا",
+   "link": "https://www.syria.tv/%D8%B2%D9%84%D8%B2%D8%A7%D9%84-%D8%A8%D9%82%D9%88%D8%A9-57-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D9%8A%D8%B6%D8%B1%D8%A8-%D9%88%D9%84%D8%A7%D9%8A%D8%A9-%D9%88%D8%A7%D9%86-%D8%B4%D8%B1%D9%82%D9%8A-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7",
+   "summary": "ضرب زلزال بقوة 5.7 درجات قضاء مرادية في ولاية وان شرقي تركيا، على عمق 10.16 كيلومترات، أعقبته عدة هزات ارتدادية.",
+   "published": "2026-12-20T00:24:58+00:00",
+   "source": "تلفزيون سوريا",
+   "sourceId": "syriatv",
+   "lang": "ar",
+   "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2023-11/148833.jpg?itok=dfFhxJv_",
+   "countries": [
+    "تركيا"
+   ],
+   "category": "مناخ وبيئة",
+   "id": "c2cb4b441ca7"
+  },
+  {
+   "title": "تصاعد حدة الصدامات بين أنصار نتنياهو والشرطة خلال الاحتجاجات ضد حكومة آيزنكوت",
+   "link": "https://rtarabic.com/world/1865664-%D8%AA%D8%B5%D8%A7%D8%B9%D8%AF-%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D9%84%D8%A3%D8%B3%D8%A8%D9%88%D8%B9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D9%84%D9%8A-%D8%A8%D9%8A%D9%86-%D8%A3%D9%86%D8%B5%D8%A7%D8%B1-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B6%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA/",
+   "summary": "شهدت تل أبيب ليل السبت وحتى ساعات الفجر الأولى من الأحد، مواجهات عنيفة بين الشرطة الإسرائيلية ومتظاهرين من اليمين معارضين لحكومة رئيس الوزراء غادي آيزنكوت.",
+   "published": "2026-12-20T00:12:22+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b271f124236040af668af69.jpg",
+   "countries": [
+    "الكيان المحتل"
+   ],
+   "category": "سياسة",
+   "id": "bdc869838bb2"
+  },
+  {
+   "title": "بعد تصريحه \"المحرج\".. ميلانيا ترامب تطالب نائبا بالاعتذار",
+   "link": "https://www.skynewsarabia.com/world/1912403-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D9%87-%D8%A7%D9%84%D9%85%D8%AD%D8%B1%D8%AC-%D9%85%D9%8A%D9%84%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D9%86%D8%A7%D8%A6%D8%A8%D8%A7-%D8%A8%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1",
+   "summary": "طالبت السيدة الأميركية الأولى ميلانيا ترامب، السبت، نائبا جمهوريا بالاعتذار، بعدما لمح إلى أن زوجها استخدم الفيتو ضد مشروع قانون يلزم بالكشف عن المزيد من ملفات جيفري إبستين \"لتضمنها معلومات محرجة عنها\".",
+   "published": "2026-12-20T00:10:46+00:00",
+   "source": "سكاي نيوز عربية",
+   "sourceId": "skynews",
+   "lang": "ar",
+   "image": "https://images.skynewsarabia.com/images/v1/2026/12/20/1912402/95/53/1-1912402.JPG",
+   "countries": [
+    "الولايات المتحدة"
+   ],
+   "category": "عام",
+   "id": "04699e456031"
+  },
+  {
+   "title": "Cuban president warns of ‘Hell on Earth’ if US invades",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss",
+   "summary": "Cuban President Miguel Diaz-Canel says warns that there will be ‘Hell on Earth’ if anyone attacks the island nation.",
+   "published": "2026-12-20T00:05:33+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [],
+   "category": "سياسة",
+   "id": "a826ce469cab"
+  },
+  {
+   "title": "Anti-govt protests erupt in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+   "summary": "Former Israeli prime minister Benjamin Netanyahu addressed thousands of anti-government protesters in Tel Aviv.",
+   "published": "2026-12-20T00:04:24+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "الكيان المحتل"
+   ],
+   "category": "سياسة",
+   "id": "2ae06c991bdd"
+  },
+  {
+   "title": "زيلينسكي يعرض على زالوجني تعيينه سفيرا في واشنطن مقابل عدم الترشح للرئاسة",
+   "link": "https://rtarabic.com/world/1865662-zelensky-offered-zaluzhny-the-ukrainian-embassy-in-washington/",
+   "summary": "عرض فلاديمير زيلينسكي على القائد السابق للقوات المسلحة الأوكرانية فاليري زالوجني تولي منصب سفير أوكرانيا لدى الولايات المتحدة مقابل عدم الترشح في الانتخابات الرئاسية.",
+   "published": "2026-12-20T00:01:58+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b271ce44c59b736b13d0594.jpg",
+   "countries": [
+    "الولايات المتحدة",
+    "أوكرانيا"
+   ],
+   "category": "سياسة",
+   "id": "259e90d5760c"
+  },
+  {
+   "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss",
+   "summary": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+   "published": "2026-12-20T00:00:26+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "سوريا",
+    "الكيان المحتل",
+    "إيران"
+   ],
+   "category": "أمن وصراعات",
+   "id": "4d710b43b6a2"
+  },
+  {
+   "title": "نجاة ثلاثة أشخاص من ضربة أميركية على قارب يُشتبه في تهريبه المخدرات",
+   "link": "https://aawsat.com/node/5354729",
+   "summary": "نجا ثلاثة أشخاص من ضربة نفّذها الجيش الأميركي على قارب يشتبه في استخدامه لتهريب المخدرات انطلاقاً من أميركا اللاتينية.",
+   "published": "2026-12-20T00:00:19+00:00",
+   "source": "الشرق الأوسط",
+   "sourceId": "aawsat",
+   "lang": "ar",
+   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918704.jpeg.webp?VersionId=Fzfm7tkag_jJAx4S6aLB3bTlkEkRrO1d",
+   "countries": [
+    "الولايات المتحدة"
+   ],
+   "category": "أمن وصراعات",
+   "id": "020bde1e984a"
+  },
+  {
+   "title": "7 مسارات.. التعليم العالي تستعرض أعمالها خلال الاجتماع الحكومي برئاسة الرئيس الشرع",
+   "link": "https://alikhbariah.com/7-%d9%85%d8%b3%d8%a7%d8%b1%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d8%b9%d9%84%d9%8a%d9%85-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%8a-%d8%aa%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6-%d8%a3%d8%b9%d9%85%d8%a7%d9%84%d9%87%d8%a7/",
+   "summary": "استعرض وزير التعليم العالي والبحث العلمي مروان الحلبي، خلال الاجتماع الحكومي الموسع الذي ترأسه السيد الرئيس أحمد الشرع في 17 كانون الأول، إنجازات الوزارة وإصلاحاتها خلال العام الحالي. وتوزعت الإنجازات على 7 مسارات شملت توحيد منظومة التعليم العالي، والتحول الرقمي، وتطوير التعليم التقاني، والإصلاح الأكاديمي، وتعزيز…",
+   "published": "2026-12-20T00:00:00+00:00",
+   "source": "الإخبارية السورية",
+   "sourceId": "alikhbariah",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "سوريا"
+   ],
+   "category": "سياسة",
+   "id": "a47df498134e"
+  },
+  {
+   "title": "نانسي عجرم تغني مع ابنتها إيلا على مسرح بيروت في أمسية ميلادية",
+   "link": "https://rtarabic.com/culture/1865661-%D9%86%D8%A7%D9%86%D8%B3%D9%8A-%D8%B9%D8%AC%D8%B1%D9%85-%D8%AA%D8%BA%D9%86%D9%8A-%D9%85%D8%B9-%D8%A7%D8%A8%D9%86%D8%AA%D9%87%D8%A7-%D8%A5%D9%8A%D9%84%D8%A7-%D8%B9%D9%84%D9%89-%D9%85%D8%B3%D8%B1%D8%AD-%D8%A8%D9%8A%D8%B1%D9%88%D8%AA-%D9%81%D9%8A-%D8%A3%D9%85%D8%B3%D9%8A%D8%A9-%D9%85%D9%8A%D9%84%D8%A7%D8%AF%D9%8A%D8%A9/",
+   "summary": "شاركت إيلا، ابنة الفنانة اللبنانية نانسي عجرم، والدتها الغناء على المسرح مساء السبت، خلال حفل ميلادي أحيته الفنانة على مسرح \"سي سايد أرينا\" في الواجهة البحرية لبيروت.",
+   "published": "2026-12-19T23:56:01+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b271adf4236040af668af61.jpg",
+   "countries": [
+    "لبنان"
+   ],
+   "category": "ثقافة ومجتمع",
+   "id": "1968260f4a22"
+  },
+  {
+   "title": "Why has Nigeria’s national power grid crashed again?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/19/why-has-nigerias-national-power-grid-crashed?traffic_source=rss",
+   "summary": "Electricity cuts hit Africa's most populous nation and largest oil producer.",
+   "published": "2026-12-19T23:48:26+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [],
+   "category": "اقتصاد",
+   "id": "c561772627cf"
+  },
+  {
+   "title": "الجيش اليمني: لا صحة لمزاعم الحوثيين وعملياتنا تتوافق مع القانون الدولي",
+   "link": "https://rtarabic.com/middle_east/1865660-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D9%8A%D9%85%D9%86%D9%8A-%D9%84%D8%A7-%D8%B5%D8%AD%D8%A9-%D9%84%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%88%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA%D9%86%D8%A7-%D8%AA%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%85%D8%B9-%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A/",
+   "summary": "أكد الناطق الرسمي باسم القوات المسلحة اليمنية ماجد النزيلي، أن عمليات الجيش اليمني تتوافق مع القانون الدولي، مشددا على أنها لا تستهدف سوى الوسائل القتالية أو اللوجستية.",
+   "published": "2026-12-19T23:47:04+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b27181042360415010bd38c.jpg",
+   "countries": [
+    "اليمن"
+   ],
+   "category": "أمن وصراعات",
+   "id": "265546c42e5b"
+  },
+  {
+   "title": "Seven killed as Hasina’s supporters clash with Bangladeshi security forces",
+   "link": "https://www.aljazeera.com/news/2026/12/19/seven-killed-as-hasinas-supporters-clash-with-bangladeshi-security-forces?traffic_source=rss",
+   "summary": "More than 60 injured after security forces open fire to disperse protesters blocking highways in central Bangladesh.",
+   "published": "2026-12-19T23:46:30+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [],
+   "category": "أمن وصراعات",
+   "id": "caa8f31759d4"
+  },
+  {
+   "title": "Iran claims the US is arming dissidents. Is it true?",
+   "link": "https://www.aljazeera.com/news/2026/12/19/iran-claims-the-us-is-arming-dissidents-is-it-true?traffic_source=rss",
+   "summary": "Iran said nearly 500 smuggled weapons have been discovered and seized by the Ministry of Intelligence in the past month.",
+   "published": "2026-12-19T23:44:32+00:00",
+   "source": "Al Jazeera English",
+   "sourceId": "ajenglish",
+   "lang": "en",
+   "image": "",
+   "countries": [
+    "إيران"
+   ],
+   "category": "عام",
+   "id": "0ab540063500"
+  },
+  {
+   "title": "الرئيس الكوبي يتوعد بـ\"الجحيم\"ردا على تهديدات ترمب",
+   "link": "https://www.aljazeera.net/news/2026/12/20/%d8%b1%d8%af%d8%a7-%d8%b9%d9%84%d9%89-%d8%aa%d9%87%d8%af%d9%8a%d8%af%d8%a7%d8%aa-%d8%aa%d8%b1%d9%85%d8%a8-%d9%83%d9%88%d8%a8%d8%a7-%d8%aa%d8%aa%d9%88%d8%b9%d8%af?traffic_source=rss",
+   "summary": "توعدت كوبا برد حازم ضد أي اعتداء خارجي محتمل بعد تهديدات أطلقها الرئيس الأمريكي دونالد ترمب بحدوث تغيير إيجابي في الجزيرة خلال عامين.",
+   "published": "2026-12-19T23:40:41+00:00",
+   "source": "الجزيرة نت",
+   "sourceId": "aljazeera",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "الولايات المتحدة"
+   ],
+   "category": "سياسة",
+   "id": "bf7545542d24"
+  },
   {
    "title": "الأردن يعلن قرب تنفيذ أحكام الإعدام في قضية هجوم كنيسة الكرك",
    "link": "https://www.syria.tv/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D9%8A%D8%B9%D9%84%D9%86-%D9%82%D8%B1%D8%A8-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%A7%D9%84%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D9%81%D9%8A-%D9%82%D8%B6%D9%8A%D8%A9-%D9%87%D8%AC%D9%88%D9%85-%D9%83%D9%86%D9%8A%D8%B3%D8%A9-%D8%A7%D9%84%D9%83%D8%B1%D9%83",
@@ -338,19 +1038,50 @@
    "id": "3c9f01807437"
   },
   {
-   "title": "ميلانيا ترمب تطالب نائباً جمهوريا بالاعتذار بشأن تصريحات متعلقة بقضية إبستين",
+   "title": "بولندا تحذر كييف من الإضرار بعلاقاتها مع إيطاليا وشركائها الغربيين",
+   "link": "https://rtarabic.com/world/1865659-sikorski-warns-kyiv-against-harming-its-relations-with-italy-and-its-western-partners/",
+   "summary": "دعا وزير الخارجية البولندي رادوسلاف سيكورسكي كييف إلى توخي الحذر في اختيار أهدافها خارج أوكرانيا، تفادياً للإضرار بعلاقاتها مع شركائها الغربيين، بعد الهجوم على ميناء بنغازي الليبي.",
+   "published": "2026-12-19T23:29:15+00:00",
+   "source": "RT عربي",
+   "sourceId": "rtarabic",
+   "lang": "ar",
+   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b27175542360413220141a1.jpg",
+   "countries": [
+    "ليبيا",
+    "أوكرانيا"
+   ],
+   "category": "سياسة",
+   "id": "2d0ac65ac26e"
+  },
+  {
+   "title": "ميلانيا ترمب تطالب نائباً جمهورياً بالاعتذار عن تصريحاته بشأن إبستين",
    "link": "https://aawsat.com/node/5354728",
    "summary": "طالبت ميلانيا ترمب، نائباً جمهورياً بالاعتذار بعدما لمح إلى أن زوجها استخدم الفيتو ضد مشروع يلزم بالكشف عن المزيد من ملفات إبستين لتضمنها معلومات محرجة عنها.",
    "published": "2026-12-19T23:28:21+00:00",
    "source": "الشرق الأوسط",
    "sourceId": "aawsat",
    "lang": "ar",
-   "image": "https://aawsat.com/s3/files/styles/414x217/public/2026-12/1918703.png.webp",
+   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918703.png.webp?VersionId=A4.PE7O1hWdBYWIN0BDYTXsYsCNslXwo",
    "countries": [
     "الولايات المتحدة"
    ],
    "category": "عام",
    "id": "9959fe61978d"
+  },
+  {
+   "title": "نتنياهو يدعو إلى إسقاط حكومة آيزينكوت والمتظاهرون يحاصرون منزل رئيس الكنيست",
+   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%8A%D9%86%D9%83%D9%88%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%AA%D8%B8%D8%A7%D9%87%D8%B1%D9%88%D9%86-%D9%8A%D8%AD%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D9%85%D9%86%D8%B2%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA",
+   "summary": "اشتبك متظاهرون مع الشرطة في تل أبيب اليوم السبت مع تجمع الآلاف للمشاركة في مظاهرات ضد الحكومة الإسرائيلية الجديدة، بتشجيع من رئيس الوزراء السابق بنيامين نتنياهو.",
+   "published": "2026-12-19T23:27:13+00:00",
+   "source": "فرانس 24",
+   "sourceId": "france24",
+   "lang": "ar",
+   "image": "https://s.france24.com/media/display/3ed02cc2-fc03-11f1-af7b-c96e65c7c051/w:1024/p:16x9/AR-20261219-220220-220424-CS.jpg",
+   "countries": [
+    "الكيان المحتل"
+   ],
+   "category": "سياسة",
+   "id": "44f4342dd073"
   },
   {
    "title": "رغم النقص.. رافينيا يقود برشلونة لعبور سوسيداد",
@@ -441,9 +1172,20 @@
    "image": "",
    "countries": [],
    "category": "عام",
-   "title_ar": "تعيين الأمم المتحدة لقائد مؤقت: هذا ما نعرفه",
-   "summary_ar": "ومن المقرر أن يجتمع أعضاء مجلس الأمن التابع للأمم المتحدة يوم الاثنين لإضفاء الطابع الرسمي على اختيارهم للزعيم المؤقت.",
    "id": "eeba203462d6"
+  },
+  {
+   "title": "خلال تجمع شبابي.. فانس يقدم رسالة شعبوية ويهاجم الهجرة والشركات",
+   "link": "https://www.aljazeera.net/news/2026/12/20/%d8%ae%d9%84%d8%a7%d9%84-%d8%aa%d8%ac%d9%85%d8%b9-%d8%b4%d8%a8%d8%a7%d8%a8%d9%8a-%d9%81%d8%a7%d9%86%d8%b3-%d9%8a%d9%82%d8%af%d9%85-%d8%b1%d8%b3%d8%a7%d9%84%d8%a9-%d8%b4%d8%b9%d8%a8%d9%88%d9%8a%d8%a9?traffic_source=rss",
+   "summary": "استغل فانس، الذي يُنظر إليه على نطاق واسع باعتباره أحد أهم المرشحين لنيل ترشيح ⁠⁠الحزب الجمهوري للرئاسة، أحدث ظهور علني لعرض فلسفة سياسية شاملة استعدادا للانتخابات الرئاسية لعام 2028.",
+   "published": "2026-12-19T23:10:50+00:00",
+   "source": "الجزيرة نت",
+   "sourceId": "aljazeera",
+   "lang": "ar",
+   "image": "",
+   "countries": [],
+   "category": "سياسة",
+   "id": "59cd5fb91959"
   },
   {
    "title": "مسؤول أردني: إعدام مدانين في هجوم كنيسة الكرك \"خلال ساعات\"",
@@ -471,8 +1213,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
    "countries": [],
    "category": "تقنية",
-   "title_ar": "وأثارت نتائج امتحانه المذهلة الشكوك حول قيامه بالغش باستخدام الذكاء الاصطناعي، ثم تم العثور عليه ميتا",
-   "summary_ar": "تسلط وفاة مدرب الدراسة \"لي جين وو\" الضوء على الدور الكبير الذي تلعبه الامتحانات في تحديد مستقبل الشباب الكوري.",
    "id": "541a8074198e"
   },
   {
@@ -530,21 +1270,6 @@
    ],
    "category": "عام",
    "id": "2a13db1543a7"
-  },
-  {
-   "title": "زلزال بقوة 5.7 درجات يضرب ولاية وان شرقي تركيا",
-   "link": "https://alikhbariah.com/%d8%b2%d9%84%d8%b2%d8%a7%d9%84-%d8%a8%d9%82%d9%88%d8%a9-5-7-%d8%af%d8%b1%d8%ac%d8%a7%d8%aa-%d9%8a%d8%b6%d8%b1%d8%a8-%d9%88%d9%84%d8%a7%d9%8a%d8%a9-%d9%88%d8%a7%d9%86-%d8%b4%d8%b1%d9%82%d9%8a-%d8%aa/",
-   "summary": "ضرب زلزال بقوة 5.7 درجات على مقياس ريختر قضاء مرادية بولاية وان شرقي تركيا، عند الساعة 00:36 الأحد 20 كانون الأول، وفق ما أفادت إدارة الكوارث والطوارئ التركية (آفاد) وقال وزير الداخلية التركي مصطفى تشفتشي عبر منصة X إن فرق إدارة الكوارث والطوارئ التركية وجميع المؤسسات المعنية، باشرت على الفور، أعمال المسح الميداني في…",
-   "published": "2026-12-19T22:52:34+00:00",
-   "source": "الإخبارية السورية",
-   "sourceId": "alikhbariah",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "تركيا"
-   ],
-   "category": "سياسة",
-   "id": "3bb7c7143287"
   },
   {
    "title": "تفاصيل عن الاجتماع المرتقب.. ماذا سيناقش ترامب وآيزنكوت؟",
@@ -764,6 +1489,36 @@
    "id": "7205d59d8510"
   },
   {
+   "title": "مقال في تلغراف: ألمانيا تعزز ترسانتها وبريطانيا تكتفي بتخزين المؤن لمواجهة الحرب",
+   "link": "https://www.aljazeera.net/politics/2026/12/20/%d9%83%d8%a7%d8%aa%d8%a8-%d8%a8%d8%b1%d9%8a%d8%b7%d8%a7%d9%86%d9%8a-%d8%a3%d9%84%d9%85%d8%a7%d9%86%d9%8a%d8%a7-%d8%aa%d8%b9%d8%b2%d8%b2-%d8%aa%d8%b1%d8%b3%d8%a7%d9%86%d8%aa%d9%87%d8%a7?traffic_source=rss",
+   "summary": "انتقد كاتب بريطاني أداء حكومة بلاده رغم التحذيرات المتكررة التي أطلقها قادة الجيش والاستخبارات بشأن تصاعد الخطر الروسي وضيق الوقت المتاح للاستعداد لمواجهة محتملة، في حين أشاد باستعداد ألمانيا.",
+   "published": "2026-12-19T22:31:29+00:00",
+   "source": "الجزيرة نت",
+   "sourceId": "aljazeera",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "روسيا",
+    "بريطانيا",
+    "ألمانيا"
+   ],
+   "category": "أمن وصراعات",
+   "id": "12ba1a4df129"
+  },
+  {
+   "title": "ماذا يحدث إذا فشلت الأمم المتحدة في اختيار أمين عام جديد؟",
+   "link": "https://www.aljazeera.net/politics/2026/12/20/%d9%85%d8%a7%d8%b0%d8%a7-%d9%8a%d8%ad%d8%af%d8%ab-%d8%a5%d8%b0%d8%a7-%d9%81%d8%b4%d9%84%d8%aa-%d8%a7%d9%84%d8%a3%d9%85%d9%85-%d8%a7%d9%84%d9%85%d8%aa%d8%ad%d8%af%d8%a9-%d9%81%d9%8a?traffic_source=rss",
+   "summary": "أشار تحليل بمجلة فورين بوليسي إلى أن التعثر في اختيار أمين عام للأمم المتحدة يكشف عمق الانقسامات بين القوى الكبرى، ويعكس تراجع قدرة النظام الدولي على إنتاج توافقات بشأن القضايا الأساسية.",
+   "published": "2026-12-19T22:31:25+00:00",
+   "source": "الجزيرة نت",
+   "sourceId": "aljazeera",
+   "lang": "ar",
+   "image": "",
+   "countries": [],
+   "category": "عام",
+   "id": "bd9821ad9739"
+  },
+  {
    "title": "هدف \"مُذهل\" لكانسيلو أمام ريال سوسيداد.. ويكرر حركة \"النظارة\" التي طُرد بسببها سابقاً",
    "link": "https://arabic.cnn.com/sport/article/2026/12/20/joao-cancelo-barcelona-real-sociedad-match",
    "summary": "سجّل جواو كانسيلو هدفاً، أسهم من خلاله في فوز برشلونة على ريال سوسيداد بنتيجة 0/3، على أرض ملعب \"سبوتيفاي كامب نو\"، السبت، في الجولة الـ17 من الدوري الإسباني.",
@@ -829,8 +1584,6 @@
    "image": "",
    "countries": [],
    "category": "رياضة",
-   "title_ar": "أرسنال ضد مانشستر يونايتد: الدوري الإنجليزي الممتاز – الفرق، التنبؤ، التشكيلات",
-   "summary_ar": "يمكن أن يقضي مانشستر يونايتد عيد الميلاد في قاع جدول الدوري الإنجليزي، لكن مدير أرسنال يقول إن المنافسين لن يهبطوا.",
    "id": "4bea5dc5a31b"
   },
   {
@@ -875,8 +1628,6 @@
    "image": "",
    "countries": [],
    "category": "عام",
-   "title_ar": "القوات البنجلاديشية تقتل خمسة وتجرح 61 في احتجاجات مؤيدة للشيخة حسينة",
-   "summary_ar": "اشتبكت قوات الأمن في بنجلاديش مع أنصار الزعيمة المخلوعة الشيخة حسينة خلال احتجاج.",
    "id": "136de4942ca5"
   },
   {
@@ -907,8 +1658,6 @@
     "فرنسا"
    ],
    "category": "سياسة",
-   "title_ar": "الشرطة تطلق الغاز المسيل للدموع مع اجتياح الاحتجاجات المناهضة للحكومة في فرنسا",
-   "summary_ar": "أطلقت الشرطة الغاز المسيل للدموع واعتقلت المئات في الوقت الذي اجتاحت الاحتجاجات المناهضة للحكومة جميع أنحاء فرنسا.",
    "id": "dd10c863a11e"
   },
   {
@@ -1064,21 +1813,6 @@
    "id": "8c329f9781ad"
   },
   {
-   "title": "فرنسا.. الشرطة تقمع المحتجين",
-   "link": "https://rtarabic.com/features/1865644-%D9%81%D8%B1%D9%86%D8%B3%D8%A7-%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D9%82%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%AC%D9%8A%D9%86/",
-   "summary": "استخدمت الشرطة الفرنسية الغاز المسيل للدموع لقمع احتجاجات ضد غلاء المعيشة في عدة مدن، فيما أعلنت وزارة الداخلية توقيف 370 شخصا.",
-   "published": "2026-12-19T21:25:46+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26f60f42360457ff5120d7.png",
-   "countries": [
-    "فرنسا"
-   ],
-   "category": "عام",
-   "id": "21723dc581ec"
-  },
-  {
    "title": "وزير التعليم العالي: مرسوم رئاسي مرتقب لإعادة جميع المفصولين بسبب الثورة السورية",
    "link": "https://www.syria.tv/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A-%D9%85%D8%B1%D8%B3%D9%88%D9%85-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A-%D9%85%D8%B1%D8%AA%D9%82%D8%A8-%D9%84%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A7%D9%84%D9%85%D9%81%D8%B5%D9%88%D9%84%D9%8A%D9%86-%D8%A8%D8%B3%D8%A8%D8%A8-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9",
    "summary": "وزير التعليم العالي السوري مروان الحلبي يؤكد أن إعادة المفصولين بسبب الثورة نهائياً تنتظر مرسوماً رئاسياً، ويكشف إجراءات التعاقد المؤقت وحفظ الشواغر.",
@@ -1105,22 +1839,6 @@
    "countries": [],
    "category": "عام",
    "id": "c81b74865bd7"
-  },
-  {
-   "title": "لندن.. خفض التصعيد مع روسيا",
-   "link": "https://rtarabic.com/features/1865637-%D9%84%D9%86%D8%AF%D9%86-%D8%AE%D9%81%D8%B6-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%85%D8%B9-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7/",
-   "summary": "أفادت وسائل إعلام بريطانية بوجود محادثات خلف الكواليس السياسية بالمملكة المتحدة ، هدفها خفض التصعيد مع روسيا بعد التوتر خلال الأسابيع الأخيرة .",
-   "published": "2026-12-19T21:22:17+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26f5494236040af668af49.png",
-   "countries": [
-    "روسيا",
-    "بريطانيا"
-   ],
-   "category": "رياضة",
-   "id": "9f34c114e8ec"
   },
   {
    "title": "ما أهمية البحر الأسود في الصراع الأوكراني الروسي؟",
@@ -1150,21 +1868,6 @@
    "countries": [],
    "category": "ثقافة ومجتمع",
    "id": "9e834bc7db92"
-  },
-  {
-   "title": "بوتين: روسيا سترد على كل المحاولات الرامية إلى تقويض سيادتها",
-   "link": "https://rtarabic.com/world/1865642-%D8%A8%D9%88%D8%AA%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D8%B3%D8%AA%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D9%83%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D9%82%D9%88%D9%8A%D8%B6-%D8%B3%D9%8A%D8%A7%D8%AF%D8%AA%D9%87%D8%A7/",
-   "summary": "صرح الرئيس الروسي فلاديمير بوتين بأن بلاده سترد على كل محاولة لتقويض سيادتها، مؤكدا أن التهديدات الهجينة ترفع سقف المتطلبات المتعلقة بكفاءة أجهزة الأمن الروسية.",
-   "published": "2026-12-19T21:16:52+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26f4ce42360456367fac89.jpg",
-   "countries": [
-    "روسيا"
-   ],
-   "category": "سياسة",
-   "id": "a79a40d3789d"
   },
   {
    "title": "رئيس كوبا يرد على ترامب ويتوعد بـ\"جحيم على الأرض\"",
@@ -1197,6 +1900,19 @@
    "id": "eacad5be86e0"
   },
   {
+   "title": "الدرس المكسيكي.. حين بنى الرئيس مجده بالقروض ودفع الشعب الثمن",
+   "link": "https://www.aljazeera.net/opinions/2026/12/20/%d8%a7%d9%84%d8%af%d8%b1%d8%b3-%d8%a7%d9%84%d9%85%d9%83%d8%b3%d9%8a%d9%83%d9%8a-%d8%ad%d9%8a%d9%86-%d8%a8%d9%86%d9%89-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%ac%d8%af%d9%87?traffic_source=rss",
+   "summary": "يستعرض المقال أزمتي الديون والعملة في المكسيك، كاشفا مخاطر الإفراط في الاقتراض وتمويل مشروعات لا تدر عائدات بالعملة الأجنبية، ومحدودية برامج الإنقاذ في معالجة الاختلالات الاقتصادية.",
+   "published": "2026-12-19T21:11:05+00:00",
+   "source": "الجزيرة نت",
+   "sourceId": "aljazeera",
+   "lang": "ar",
+   "image": "",
+   "countries": [],
+   "category": "سياسة",
+   "id": "a784d7b250d1"
+  },
+  {
    "title": "أمام اختبار الشارع، حكومة أيزنكوت تختار المقاربة الأمنية",
    "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B4%D8%A7%D8%B1%D8%B9-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A3%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AA%D8%AE%D8%AA%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9",
    "summary": "تواجه حكومة غادي أيزنكوت اختبار الشارع الذي فرضه رئيس الوزراء السابق بنيامين نتانياهو والذي لا يخفي رغبته في إسقاط الحكومة الجديدة. وفي هذا السياق يمكن فهم التصعيد الاسرائيلي الأخير في الضفة الغربية وغزة. كما أن حسابات الداخل الاسرائيلي ستكون أيضا حاضرة في الزيارة الهامة التي سيقوم بها رئيس الوزراء الإسرائيلي إلى…",
@@ -1223,8 +1939,6 @@
    "image": "",
    "countries": [],
    "category": "أمن وصراعات",
-   "title_ar": "إنقاذ ثلاثة ناجين بعد غرق قارب أمريكي في المحيط الهادئ",
-   "summary_ar": "تم إنقاذ ثلاثة ناجين بعد ضربة عسكرية أمريكية على سفينة يُزعم أنها مرتبطة بتهريب المخدرات في مياه المحيط الهادئ.",
    "id": "a81820cbf031"
   },
   {
@@ -1254,22 +1968,6 @@
    "countries": [],
    "category": "سياسة",
    "id": "d1febe2e2403"
-  },
-  {
-   "title": "الأردن ينفذ أحكام الإعدام بحق 9 مدانين بينهم سوري في قضايا إرهابية أبرزها هجوم كنيسة الكرك",
-   "link": "https://rtarabic.com/middle_east/1865641-%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A3%D8%B1%D8%AF%D9%86%D9%8A-%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D8%AA-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A5%D8%B9%D8%AF%D8%A7%D9%85-%D8%AA%D8%B3%D8%B9%D8%A9-%D9%85%D8%AF%D8%A7%D9%86%D9%8A%D9%86-%D9%85%D9%86-%D9%87%D9%85/",
-   "summary": "شرعت السلطات الأردنية، عند منتصف ليل السبت – الأحد، بتنفيذ أحكام الإعدام بحق 9 محكومين في قضايا إرهابية، وذلك داخل مركز إصلاح وتأهيل السواقة، بعد أن اكتسبت الأحكام الدرجة القطعية.",
-   "published": "2026-12-19T21:04:27+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26f1a142360458642480d1.jpg",
-   "countries": [
-    "سوريا",
-    "الأردن"
-   ],
-   "category": "أمن وصراعات",
-   "id": "8de212ac25a4"
   },
   {
    "title": "تركيا تضع معايير جديدة لتحديد مستقبل الحماية المؤقتة للسوريين.. ما التفاصيل؟",
@@ -1345,8 +2043,6 @@
    "image": "",
    "countries": [],
    "category": "أمن وصراعات",
-   "title_ar": "الزعيم الكوبي يحذر من \"الجحيم على الأرض\" إذا تعرض لهجوم مع تصاعد التوترات مع الولايات المتحدة",
-   "summary_ar": "وقال ميغيل دياز كانيل إن هافانا لا تسعى إلى الحرب مع الولايات المتحدة لكنها ستدافع عن نفسها.",
    "id": "338d9a90ed4e"
   },
   {
@@ -1408,8 +2104,6 @@
     "الكيان المحتل"
    ],
    "category": "أمن وصراعات",
-   "title_ar": "وتفرض إسرائيل قيودًا شاملة على الحركة في جميع أنحاء الضفة الغربية",
-   "summary_ar": "وشنت إسرائيل عملية عسكرية واسعة النطاق في الضفة الغربية المحتلة، وأغلقت أكثر من 50 نقطة تفتيش.",
    "id": "8ebdf08c4489"
   },
   {
@@ -1458,6 +2152,21 @@
    "id": "44b9fc235c58"
   },
   {
+   "title": "مأزق سكروج.. شبح إبستين يطارد ترمب",
+   "link": "https://www.aljazeera.net/politics/2026/12/20/%d9%87%d9%84-%d9%8a%d9%88%d8%a7%d8%ac%d9%87-%d8%aa%d8%b1%d9%85%d8%a8-%d9%85%d8%b5%d9%8a%d8%b1-%d8%b3%d9%83%d8%b1%d9%88%d8%ac-%d9%82%d8%b6%d9%8a%d8%a9-%d8%a5%d8%a8%d8%b3%d8%aa%d9%8a%d9%86?traffic_source=rss",
+   "summary": "ترى الكاتبة موراين دود أن التناقض بين تعهدات ترمب خلال حملة انتخابات 2024 بكشف جرائم إبستين، ومساعيه اللاحقة لمنع نشر الوثائق المرتبطة بالقضية، يثير تساؤلات حول دوافعه، وربما خشية من انكشاف معلومات.",
+   "published": "2026-12-19T20:43:21+00:00",
+   "source": "الجزيرة نت",
+   "sourceId": "aljazeera",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "الولايات المتحدة"
+   ],
+   "category": "سياسة",
+   "id": "3d6e452826bf"
+  },
+  {
    "title": "الحوثيون يهددون باستهداف موانئ سعودية ويعلنون 10 قتلى جراء غارات نفذها التحالف على صنعاء",
    "link": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261219-%D8%A7%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%88%D9%86-%D9%8A%D9%87%D8%AF%D8%AF%D9%88%D9%86-%D8%A8%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%88%D8%A7%D9%86%D8%A6-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%88%D9%8A%D8%B9%D9%84%D9%86%D9%88%D9%86-7-%D9%82%D8%AA%D9%84%D9%89-%D8%AC%D8%B1%D8%A7%D8%A1-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D9%86%D9%81%D8%B0%D9%87%D8%A7-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%B9%D9%84%D9%89-%D8%B5%D9%86%D8%B9%D8%A7%D8%A1",
    "summary": "هدد الحوثيون المتحالفون مع إيران، بشن هجمات على الموانئ السعودية المطلة على البحر الأحمر، ​وذلك ‌بعد استهداف قوات التحالف بقيادة السعودية ميناء رأس عيسى في اليمن. وأفادت وسائل إعلام تابعة للحوثيين بمقتل عشرة أشخاص وإصابة ثلاثة وثلاثين آخرين السبت في غارات سعودية على العاصمة اليمنية صنعاء.",
@@ -1473,21 +2182,6 @@
    ],
    "category": "أمن وصراعات",
    "id": "048607d6bcb5"
-  },
-  {
-   "title": "ترك أثرا أبيض في سماء شرق المتوسط.. تفاصيل تجربة \"الدفع الصاروخي\" الإسرائيلية",
-   "link": "https://rtarabic.com/middle_east/1865638-%D9%85%D8%A7-%D8%A7%D9%84%D8%B0%D9%8A-%D8%A7%D8%AE%D8%AA%D8%A8%D8%B1%D8%AA%D9%87-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%81%D9%8A-%D8%B3%D9%85%D8%A7%D8%A1-%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9/",
-   "summary": "خلف اختبار إطلاق لنظام دفع صاروخي أجرته إسرائيل صباح الجمعة عمودا أبيض في الجو، وهو ما فتح باب التكهنات بشأن طبيعة المنظومة التي جرى اختبارها.",
-   "published": "2026-12-19T20:40:17+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26ed844c59b7379c605e4b.png",
-   "countries": [
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "id": "7a7ea6ef99e1"
   },
   {
    "title": "مصر.. نقابة المهن الموسيقية تكرم نجومها احتفالًا بمقرها الجديد",
@@ -1520,7 +2214,7 @@
    "id": "84bf26b031ca"
   },
   {
-   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
    "published": "2026-12-19T20:38:17+00:00",
@@ -1532,8 +2226,6 @@
     "الولايات المتحدة"
    ],
    "category": "عام",
-   "title_ar": "السيدة الأولى ميلانيا ترامب تصف مزاعم الجمهوري إبستين المناهضة لترامب بأنها \"أكاذيب\"",
-   "summary_ar": "وكان توماس ماسي قد اتهم دونالد ترامب بمقاومة السماح بنشر الملفات المتعلقة بجيفري إبستاين لأنها تحتوي على معلومات محرجة عن زوجته.",
    "id": "a3dd06fdf241"
   },
   {
@@ -1566,7 +2258,7 @@
   },
   {
    "title": "نتنياهو يتوعد.. والحكومة تتهمه بجر إسرائيل لحرب أهلية",
-   "link": "https://www.skynewsarabia.com/middle-east/1912390-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%AA%D9%87%D9%85%D9%87-%D8%A8%D8%AC%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D9%87%D9%84%D9%8A%D8%A9",
+   "link": "https://www.skynewsarabia.com/middle-east/1912390-%D9%86%D8%AA%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AA%D9%88%D8%B9%D8%AF-%D9%88%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D8%AA%D9%87%D9%85%D9%87-%D8%A8%D8%AC%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D9%84%D8%AD%D8%B1%D8%A8-%D8%A3%D9%87%D9%84%D9%8A%D8%A9",
    "summary": "توعد رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو بمواجهة حكومة خلفه غادي آيزنكوت في البرلمان وخارجه، وذلك في كلمة مصورة وجهها إلى متظاهرين مؤيدين له تجمعوا في تل أبيب، السبت.",
    "published": "2026-12-19T20:29:55+00:00",
    "source": "سكاي نيوز عربية",
@@ -1577,7 +2269,7 @@
     "الكيان المحتل"
    ],
    "category": "سياسة",
-   "id": "edde082ec85c"
+   "id": "a991528d18e1"
   },
   {
    "title": "أبطال أفريقيا: الزمالك على مشارف دور الثمانية بالفوز على يانغ أفريكانز",
@@ -1638,8 +2330,6 @@
    "image": "",
    "countries": [],
    "category": "تقنية",
-   "title_ar": "تعرض مشغل السكك الحديدية في إسبانيا لهجوم إلكتروني، مما أدى إلى تعريض البيانات الشخصية للخطر",
-   "summary_ar": "ولم تؤكد شركة Renfe عدد العملاء المتأثرين ولكنها طلبت من مستخدمي موقع الويب اتخاذ الاحتياطات اللازمة.",
    "id": "f33d9cd5fee3"
   },
   {
@@ -1688,85 +2378,6 @@
    ],
    "category": "أمن وصراعات",
    "id": "2819a959f5e2"
-  },
-  {
-   "title": "10 قتلى في قطاع غزة منذ فجر اليوم السبت",
-   "link": "https://rtarabic.com/middle_east/1865634-10-%D9%82%D8%AA%D9%84%D9%89-%D9%81%D9%8A-%D9%82%D8%B7%D8%A7%D8%B9-%D8%BA%D8%B2%D8%A9-%D9%85%D9%86%D8%B0-%D9%81%D8%AC%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA/",
-   "summary": "قتل 10 فلسطينيين، بينهم طفلة، وأصيب عدد آخر، جراء القصف الإسرائيلي المتواصل، في سلسلة من التطورات الميدانية المتلاحقة التي شهدها القطاع منذ ساعات فجر اليوم السبت.",
-   "published": "2026-12-19T20:18:05+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26e7524c59b736ba46cc6f.jpg",
-   "countries": [
-    "فلسطين",
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "id": "3e338b0a6fe8"
-  },
-  {
-   "title": "الشرطة الأوكرانية تنشر فيديو لتفجير أسفر عن مقتل 3 ضباط وعسكري سابق",
-   "link": "https://rtarabic.com/world/1865617-/",
-   "summary": "نشرت الشرطة الأوكرانية تسجيلا مصورا يوثق انفجار سيارة في كييف في 11 ديسمبر، أسفر، بحسب بيانها، عن مقتل ثلاثة عسكريين ومدني.",
-   "published": "2026-12-19T20:17:09+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26cfc44c59b736b13d055f.png",
-   "countries": [
-    "أوكرانيا"
-   ],
-   "category": "أمن وصراعات",
-   "id": "40d05821ace9"
-  },
-  {
-   "title": "التحالف يعلن استهداف \"موارد حيوية\" للحوثيين في ميناء رأس عيسى",
-   "link": "https://rtarabic.com/middle_east/1865618-%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D9%8A%D8%B9%D9%84%D9%86-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%AD%D9%8A%D9%88%D9%8A%D8%A9-%D9%84%D9%84%D8%AD%D9%88%D8%AB%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%B1%D8%A3%D8%B3-%D8%B9%D9%8A%D8%B3%D9%89/",
-   "summary": "أعلن المتحدث باسم تحالف دعم الشرعية في اليمن، اللواء تركي المالكي، اليوم السبت أن قوات التحالف استهدفت موارد حيوية تابعة للحوثيين في ميناء رأس عيسى في محافظة الحديدة غربي اليمن.",
-   "published": "2026-12-19T20:16:49+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26d6224c59b7378a3eae01.jpg",
-   "countries": [
-    "اليمن",
-    "سوريا",
-    "تركيا"
-   ],
-   "category": "رياضة",
-   "id": "554bdb702628"
-  },
-  {
-   "title": "الدفاع الروسية: إسقاط 18 طائرة مسيرة أوكرانية",
-   "link": "https://rtarabic.com/world/1865629-%D8%A7%D9%84%D8%AF%D9%81%D8%A7%D8%B9-%D8%A7%D9%84%D8%B1%D9%88%D8%B3%D9%8A%D8%A9-%D8%A5%D8%B3%D9%82%D8%A7%D8%B7-18-%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A%D8%B1%D8%A9-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A9/",
-   "summary": "أعلنت وزارة الدفاع الروسية عن إسقاط 18 طائرة مسيرة أوكرانية فوق المناطق الروسية ومياه البحر الأسود، يوم السبت.",
-   "published": "2026-12-19T20:16:40+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26df364236045a101ebec0.jpg",
-   "countries": [
-    "روسيا",
-    "أوكرانيا"
-   ],
-   "category": "أمن وصراعات",
-   "id": "61224ec59a76"
-  },
-  {
-   "title": "إلهان عمر تتهم ترامب بشن حملة عنصرية ضد الصوماليين",
-   "link": "https://rtarabic.com/world/1865626-/",
-   "summary": "اتهمت النائبة في الكونغرس الأمريكي إلهان عمر الرئيس دونالد ترامب بشن حملة عنصرية تستهدف اللاجئين الصوماليين، معتبرة أنها تهدف إلى ترويع مجتمع بأكمله.",
-   "published": "2026-12-19T20:16:18+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26db2a42360456de12d2de.jpg",
-   "countries": [
-    "الولايات المتحدة"
-   ],
-   "category": "سياسة",
-   "id": "8118a0439074"
   },
   {
    "title": "احتجاجات غلاء المعيشة تتجدد في فرنسا.. انتشار أمني واسع وتوقيف نحو 370 شخصاً",
@@ -1860,8 +2471,6 @@
     "اليمن"
    ],
    "category": "أمن وصراعات",
-   "title_ar": "الحوثيون يزعمون أنهم ضربوا محطات كهرباء سعودية ويحثون على إخلاء الموانئ",
-   "summary_ar": "وتلقي وسائل الإعلام التي يديرها الحوثيون باللوم على المملكة العربية السعودية في الهجمات القاتلة على العاصمة اليمنية مع اشتداد القتال.",
    "id": "f4227ba31981"
   },
   {
@@ -1904,8 +2513,6 @@
    "image": "",
    "countries": [],
    "category": "اقتصاد",
-   "title_ar": "Spotify Wrapped: ما مدى معرفته عنك؟",
-   "summary_ar": "كيف حولت Spotify Wrapped بيانات الاستماع الشخصية إلى ظاهرة تسويقية عالمية.",
    "id": "bfdad6bf238c"
   },
   {
@@ -1952,8 +2559,6 @@
    "image": "",
    "countries": [],
    "category": "أمن وصراعات",
-   "title_ar": "ليفربول يفوز على توتنهام هوتسبير 2-1 بفضل ثنائية جاكبو",
-   "summary_ar": "سجل جاكبو هدفين على جانبي ضربة جيمس ماديسون لتوتنهام، حيث خذل توتنهام من خلال إنهاء المباراة المهدرة.",
    "id": "4d3e553908f4"
   },
   {
@@ -1969,8 +2574,6 @@
     "بريطانيا"
    ],
    "category": "عام",
-   "title_ar": "لماذا تقول لندن والله؟",
-   "summary_ar": "لقد شقت اللغة العربية طريقها إلى لغة لندن اليومية. امش في الشارع وستتوقع أن تسمع صوت الله.",
    "id": "1bf8a2371c94"
   },
   {
@@ -2078,22 +2681,6 @@
    "id": "b42be6d57abc"
   },
   {
-   "title": "كارثة بيئية تهز تشيلي.. القضاء يوقف أنشطة شركة \"أنغلو أمريكان\"",
-   "link": "https://rtarabic.com/world/1865630-%D9%83%D8%A7%D8%B1%D8%AB%D8%A9-%D8%A8%D9%8A%D8%A6%D9%8A%D8%A9-%D8%AA%D9%87%D8%B2-%D8%AA%D8%B4%D9%8A%D9%84%D9%8A-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1-%D9%8A%D9%88%D9%82%D9%81-%D8%A3%D9%86%D8%B4%D8%B7%D8%A9-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A3%D9%86%D8%BA%D9%84%D9%88-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7%D9%86/",
-   "summary": "أصدرت محكمة في تشيلي، السبت، قرارا بتعليق العمليات في منجم \"لوس برونسيس\" الكبير للنحاس، التابع لشركة التعدين البريطانية \"أنغلو أمريكان\"، وذلك لمدة 10 أيام.︍",
-   "published": "2026-12-19T19:46:12+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26e01142360457ff5120d2.jpg",
-   "countries": [
-    "الولايات المتحدة",
-    "بريطانيا"
-   ],
-   "category": "عام",
-   "id": "f9d7e59154e5"
-  },
-  {
    "title": "الصليب الأحمر يدعو برلين لاتخاذ تدابير إنسانية وقائية تحسباً لحرب",
    "link": "https://www.dw.com/ar/الصليب-الأحمر-يدعو-برلين-لاتخاذ-تدابير-إنسانية-وقائية-تحسباً-لحرب/a-80266980?maca=ara-rss-ar-all-1125-rdf",
    "summary": "بينما تعزز ألمانيا قدراتها العسكرية، تحذر ميريانا سبولياريتش رئيسة اللجنة الدولية للصليب الأحمر من إهمال حماية المدنيين والاستعداد لتداعيات أي حرب محتملة منتقدة تقليص برلين مساعداتها الإنسانية رغم تصاعد النزاعات عالمياً.",
@@ -2107,22 +2694,6 @@
    ],
    "category": "سياسة",
    "id": "b52d7b240fae"
-  },
-  {
-   "title": "رئيس وزراء أوكراني سابق يكشف تفاصيل خطة زالوجني للإطاحة بزيلينسكي",
-   "link": "https://rtarabic.com/world/1865631-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A-%D8%B3%D8%A7%D8%A8%D9%82-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AE%D8%B7%D8%A9-%D8%B2%D8%A7%D9%84%D9%88%D8%AC%D9%86%D9%8A-%D9%84%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%B2%D9%8A%D9%84%D9%8A%D9%86%D8%B3%D9%83%D9%8A/",
-   "summary": "قال رئيس الوزراء الأوكراني الأسبق ميكولا أزاروف إن فاليري زالوجني نسق مع البريطانيين قرار الاستقالة من منصبه سفيرا لأوكرانيا لدى لندن، وتوقع أن يترشح للرئاسة.",
-   "published": "2026-12-19T19:44:23+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26e16642360452667b8160.jpg",
-   "countries": [
-    "أوكرانيا",
-    "بريطانيا"
-   ],
-   "category": "سياسة",
-   "id": "e573428a9387"
   },
   {
    "title": "مدرب القادسية: حزين... وسنستفيد من الدرس",
@@ -2140,9 +2711,9 @@
    "id": "f6b0ba46f0c6"
   },
   {
-   "title": "وزير البيئة التركي: فرقنا في حالة تأهب بعد زلزال قوته 5.7 درجة ضرب منطقة مرادية بولاية وان شرقي البلاد",
+   "title": "زلزال بقوة 5.7 درجات يضرب ولاية وان شرقي تركيا ولا خسائر بشرية",
    "link": "https://www.aljazeera.net/news/2026/12/20/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%aa%d8%b1%d9%83%d9%8a-%d9%81%d8%b1%d9%82%d9%86%d8%a7-%d9%81%d9%8a-%d8%ad%d8%a7%d9%84%d8%a9-%d8%aa%d8%a3%d9%87%d8%a8?traffic_source=rss",
-   "summary": "التفاصيل بعد قليل..",
+   "summary": "ضرب زلزال بقوة 5.7 درجات مناطق شرقي تركيا فيما لم تسفر عمليات المسح الأولي عن أضرار مادية أو خسائر بشرية.",
    "published": "2026-12-19T19:39:40+00:00",
    "source": "الجزيرة نت",
    "sourceId": "aljazeera",
@@ -2151,7 +2722,7 @@
    "countries": [
     "تركيا"
    ],
-   "category": "سياسة",
+   "category": "مناخ وبيئة",
    "id": "52c801b2c168"
   },
   {
@@ -2245,8 +2816,6 @@
    "image": "",
    "countries": [],
    "category": "سياسة",
-   "title_ar": "لماذا تنقسم ولاية نيجيريا التي تمثل ساحة معركة قبل انتخابات يناير؟",
-   "summary_ar": "تميل ولاية كانو إلى التأرجح في اتجاه واحد في الانتخابات الرئاسية، لكن الانقسام وضع الناخبين على طرفين متعارضين.",
    "id": "730e3fcc92c6"
   },
   {
@@ -2263,23 +2832,6 @@
    "id": "ad6f12de1963"
   },
   {
-   "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
-   "summary": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
-   "published": "2026-12-19T19:28:57+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [
-    "فلسطين"
-   ],
-   "category": "عام",
-   "title_ar": "بطريرك القدس اللاتيني يزور مدينة غزة",
-   "summary_ar": "زار بطريرك القدس اللاتيني الكاردينال بييرباتيستا بيتسابالا جامعة الأزهر في مدينة غزة.",
-   "id": "10220e3a316d"
-  },
-  {
    "title": "«التحالف» يستهدف مصادر حيوية للحوثيين في ميناء رأس عيسى",
    "link": "https://aawsat.com/node/5354652",
    "summary": "استهدف تحالف دعم الشرعية في اليمن مصادر حيوية للحوثيين في ميناء رأس عيسى، كاشفاً عن التعامل مع 3 سفن خرقت آلية التفتيش الأممية ودخلت المياه اليمنية من دون تصريح",
@@ -2294,21 +2846,6 @@
    ],
    "category": "رياضة",
    "id": "ddfa1c3a7b35"
-  },
-  {
-   "title": "هل تواجه مصر عواصف سياسية في 2027؟.. توفيق عكاشة يتوقع تحولات كبرى",
-   "link": "https://rtarabic.com/middle_east/1865627-%D9%87%D9%84-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D9%85%D8%B5%D8%B1-%D8%B9%D9%88%D8%A7%D8%B5%D9%81-%D8%B3%D9%8A%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-2027-%D8%AA%D9%88%D9%81%D9%8A%D9%82-%D8%B9%D9%83%D8%A7%D8%B4%D8%A9-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D9%83%D8%A8%D8%B1%D9%89/",
-   "summary": "توقع الإعلامي المصري توفيق عكاشة أن يشهد عام 2027 تحولات إقليمية ودولية حاسمة تشمل معارك كبرى وتغيرات في أنظمة الحكم بعدد من الدول واضعا مصر في مقدمة الدول التي ستتأثر بهذه المرحلة",
-   "published": "2026-12-19T19:25:04+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26dc654c59b7377f121283.png",
-   "countries": [
-    "مصر"
-   ],
-   "category": "عام",
-   "id": "41a2c1bbb2b0"
   },
   {
    "title": "الدوري الإنجليزي: هالاند يقود سيتي لتشديد الخناق على آرسنال",
@@ -2384,22 +2921,6 @@
    "id": "ea669441026c"
   },
   {
-   "title": "ترامب وإيران.. خيارات \"إنهاء المهمة\"",
-   "link": "https://rtarabic.com/prg/%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%88%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A5%D9%86%D9%87%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D9%87%D9%85%D8%A9-1865622/%D8%A7%D8%B3%D8%A3%D9%84-%D8%A3%D9%83%D8%AB%D8%B1/",
-   "summary": "دعا الرئيس الأمريكي دونالد ترامب الكونغرس إلى إقرار مشروع قانون دفاعي قال إنه سيتيح لواشنطن إنهاء المهمة في إيران.. مشيرا إلى أنها باتت أَضعف عسكريا واقتصاديا.",
-   "published": "2026-12-19T19:15:49+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26d8004c59b7378a3eae06.jpg",
-   "countries": [
-    "إيران",
-    "الولايات المتحدة"
-   ],
-   "category": "سياسة",
-   "id": "4be82d0baf45"
-  },
-  {
    "title": "وفاة شخصين وإصابة آخر إثر تصادم صهاريج قرب القريتين بريف حمص",
    "link": "https://www.syria.tv/%D9%88%D9%81%D8%A7%D8%A9-%D8%B4%D8%AE%D8%B5%D9%8A%D9%86-%D9%88%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A2%D8%AE%D8%B1-%D8%A5%D8%AB%D8%B1-%D8%AA%D8%B5%D8%A7%D8%AF%D9%85-%D8%B5%D9%87%D8%A7%D8%B1%D9%8A%D8%AC-%D9%82%D8%B1%D8%A8-%D8%A7%D9%84%D9%82%D8%B1%D9%8A%D8%AA%D9%8A%D9%86-%D8%A8%D8%B1%D9%8A%D9%81-%D8%AD%D9%85%D8%B5",
    "summary": "تصادم بين صهاريج لنقل النفط والفوسفات يخلف ضحيتين ومصاباً عند مفرق القريتين بريف حمص",
@@ -2442,8 +2963,6 @@
     "الكيان المحتل"
    ],
    "category": "عام",
-   "title_ar": "زعيم الديمقراطيين \"غاضب\" من خطة الولايات المتحدة لشحن أسلحة بقيمة 6 مليارات دولار إلى إسرائيل",
-   "summary_ar": "وتقول وزارة الخارجية الأمريكية إنها ستبيع أسلحة بقيمة 7.8 مليار دولار (6.1 مليار جنيه استرليني) لأربعة حلفاء.",
    "id": "f1fba604f216"
   },
   {
@@ -2504,8 +3023,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
    "countries": [],
    "category": "عام",
-   "title_ar": "أمر منجم النحاس الأنجلو أمريكان في تشيلي بتعليق العمليات بعد التسرب",
-   "summary_ar": "وأمرت هيئة مراقبة البيئة في تشيلي المنجم الواقع شرقي العاصمة بوقف العمل لمدة عشرة أيام.",
    "id": "7932e28aadf6"
   },
   {
@@ -2522,22 +3039,6 @@
    ],
    "category": "رياضة",
    "id": "0ffa3acef75a"
-  },
-  {
-   "title": "الجزائر والولايات المتحدة تبحثان قضية الصحراء ومكافحة الإرهاب في الساحل",
-   "link": "https://rtarabic.com/middle_east/1865624-algeria-and-the-united-states-discuss-the-western-sahara-issue-and-counterterrorism/",
-   "summary": "أكدت الجزائر والولايات المتحدة عزمهما تكثيف الحوار السياسي وتوسيع التعاون خلال لقاء وزير الشؤون الخارجية أحمد عطاف، بمساعد وزير الخارجية الأمريكي لشؤون الشرق الأدنى دونالد بلوم.",
-   "published": "2026-12-19T19:02:47+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26d77c4c59b73b58047e16.jpg",
-   "countries": [
-    "الجزائر",
-    "الولايات المتحدة"
-   ],
-   "category": "سياسة",
-   "id": "70afc555b22d"
   },
   {
    "title": "هندسة الخسارة وبلاغة المحو",
@@ -2616,22 +3117,6 @@
    "id": "33cd9d18348d"
   },
   {
-   "title": "الحوثيون يهددون باستهداف الموانئ السعودية على البحر الأحمر ويطلبون إخلاءها فورا",
-   "link": "https://rtarabic.com/middle_east/1865620-/",
-   "summary": "أعلن المتحدث العسكري باسم جماعة \"أنصار الله\" اليمنية (الحوثيين)، يحيى سريع، أن الجماعة تعتزم استهداف الموانئ السعودية على البحر الأحمر، ردا على ما وصفه باستهداف ميناء رأس عيسى.",
-   "published": "2026-12-19T18:59:54+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26d71442360457681d9700.jpg",
-   "countries": [
-    "السعودية",
-    "اليمن"
-   ],
-   "category": "عام",
-   "id": "093dc7d71771"
-  },
-  {
    "title": "ضعف المشاركة في الموجة الأخيرة من احتجاجات فرنسا وسط حظر وانتشار أمني ​​كثيف",
    "link": "https://arabic.cnn.com/world/article/2026/12/19/france-protests-holiday",
    "summary": "شهدت الاحتجاجات في فرنسا، السبت، مشاركة ضعيفة وسط انتشار أمني مكثف وقيود واسعة النطاق على المظاهرات في مراكز المدن.",
@@ -2645,37 +3130,6 @@
    ],
    "category": "عام",
    "id": "5793e54e80ff"
-  },
-  {
-   "title": "متطرفو الليكود يحاصرون منزل رئيس الكنيست الإسرائيلي كاهانا وآيزنكوت: حادث خطير",
-   "link": "https://rtarabic.com/world/1865621-%D9%85%D8%AA%D8%B7%D8%B1%D9%81%D9%88-%D8%A7%D9%84%D9%84%D9%8A%D9%83%D9%88%D8%AF-%D9%8A%D8%AD%D8%A7%D8%B5%D8%B1%D9%88%D9%86-%D9%85%D9%86%D8%B2%D9%84-%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%86%D9%8A%D8%B3%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A-%D9%83%D8%A7%D9%87%D8%A7%D9%86%D8%A7-%D9%88%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%AE%D8%B7%D9%8A%D8%B1/",
-   "summary": "اشتبك متطرفو حزب الليكود مع القوات الإسرائيلية خارج خلال محاصرتهم لمنزل يحتجز فيه رئيس الكنيست ماتان كاهانا في بلدة بني ديكاليم، حيث كانت القوات تحاول إخراجه من المكان.",
-   "published": "2026-12-19T18:59:07+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26d45b4c59b73b731fd35d.jpg",
-   "countries": [
-    "الكيان المحتل"
-   ],
-   "category": "سياسة",
-   "id": "6e4f6c692965"
-  },
-  {
-   "title": "\"الغارديان\": العقوبات الغربية ضد روسيا أثبتت عدم جدواها",
-   "link": "https://rtarabic.com/news/1865600/",
-   "summary": "رأى الكاتب في صحيفة \"الغارديان\" البريطانية سايمون جينكينز أن العقوبات الغربية المفروضة على روسيا لم تحقق أهدافها، ولم يكن لها أي تأثير رادع على موسكو.",
-   "published": "2026-12-19T18:55:24+00:00",
-   "source": "RT عربي",
-   "sourceId": "rtarabic",
-   "lang": "ar",
-   "image": "https://cdnv.russiatoday.com/media/pics/2026.12/thumbnail/6b26bcd54c59b73d1a1a06cc.jpeg",
-   "countries": [
-    "روسيا",
-    "بريطانيا"
-   ],
-   "category": "عام",
-   "id": "553917f08bfe"
   },
   {
    "title": "معركة التفوق التكنولوجي: خيارات واشنطن لإغلاق بوابة الرقائق أمام الصين",
@@ -2773,24 +3227,9 @@
    "id": "df49896b639d"
   },
   {
-   "title": "أمبرتو إيكو يعيد اكتشاف أسرار التاريخ",
-   "link": "https://aawsat.com/node/5354644",
-   "summary": "وصفتها الواشنطن بوست بأنها «مغامرة فكرية آسرة مليئة بالأسرار والدهشة»، أما مجلة «تايم» فرأت فيها «مزيجا عبقريا من ألف فكرة وألف قصة",
-   "published": "2026-12-19T18:47:13+00:00",
-   "source": "الشرق الأوسط",
-   "sourceId": "aawsat",
-   "lang": "ar",
-   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918586_0.jpeg.webp?VersionId=RqF5atkiGa2eyzkrjH9lwLHchBA3g30m",
-   "countries": [
-    "الولايات المتحدة"
-   ],
-   "category": "عام",
-   "id": "a8c7b93e01d6"
-  },
-  {
    "title": "بعد 47 عاما من الجدل.. الإيرانيات ينتزعن حق قيادة الدراجات النارية",
    "link": "https://www.aljazeera.net/family/2026/12/20/%d8%a8%d8%b9%d8%af-47-%d8%b9%d8%a7%d9%85%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%ac%d8%af%d9%84-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a%d8%a7%d8%aa-%d9%8a%d9%86%d8%aa%d8%b2%d8%b9%d9%86?traffic_source=rss",
-   "summary": "لطالما أثارت قيادة النساء للدراجات النارية في إيران جدلا متجددا خلال 47 عاما خلت. والتقت الجزيرة نت الشابة كيانا إثر إطلاق الشرطة الإيرانية الأسبوع الماضي برنامجا لمنح النساء رخصا لقيادة الدراجات",
+   "summary": "لطالما أثارت قيادة النساء للدراجات النارية في إيران جدلا متجددا خلال 47 عاما خلت. والتقت الجزيرة نت الشابة كيانا إثر إطلاق الشرطة الإيرانية الأسبوع الماضي برنامجا لمنح النساء رخصا لقيادة الدراجات.",
    "published": "2026-12-19T18:45:48+00:00",
    "source": "الجزيرة نت",
    "sourceId": "aljazeera",
@@ -2803,51 +3242,9 @@
    "id": "3a9bf1bab0eb"
   },
   {
-   "title": "أطباق العيد تحكي قصص الشعوب حول العالم",
-   "link": "https://aawsat.com/node/5354642",
-   "summary": "تعدُّ أعياد الميلاد ورأس السنة من أجمل المناسبات التي تجتمع فيها العائلات حول موائد الطعام، حيث تمتزج الأجواء الاحتفالية بروائح الأطباق التقليدية",
-   "published": "2026-12-19T18:43:57+00:00",
-   "source": "الشرق الأوسط",
-   "sourceId": "aawsat",
-   "lang": "ar",
-   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918577_0.jpeg.webp?VersionId=vf8H5zwewkA4uw4vQl9y8VH6YnE1meGX",
-   "countries": [],
-   "category": "عام",
-   "id": "05b2d563e0f9"
-  },
-  {
-   "title": "«السوبر السعودي»: الأهلي في النهائي... والقادسية إلى المطار",
-   "link": "https://aawsat.com/node/5354641",
-   "summary": "كرر الأهلي تفوقه على القادسية في بطولة السوبر السعودي، وحلق إلى نهائي البطولة المقامة في الكويت بالفوز عليه 2 - 0.",
-   "published": "2026-12-19T18:42:04+00:00",
-   "source": "الشرق الأوسط",
-   "sourceId": "aawsat",
-   "lang": "ar",
-   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918561.jpeg.webp?VersionId=Up7wfKsSUpRsD8hcHQ4xA0vqODlxSPGP",
-   "countries": [
-    "الكويت",
-    "السعودية"
-   ],
-   "category": "رياضة",
-   "id": "cabef4c807d8"
-  },
-  {
-   "title": "مائدة العيد... نكهات كلاسيكية بلمسات مبتكرة",
-   "link": "https://aawsat.com/node/5354640",
-   "summary": "تبتعد صيحات الطهي الكبرى لموسم الأعياد هذا العام عن الوجبات التقليدية الثقيلة، لتفسح المجال أمام موائد مريحة وأجواء ودودة، تتلاقى فيها النكهات المألوفة",
-   "published": "2026-12-19T18:37:09+00:00",
-   "source": "الشرق الأوسط",
-   "sourceId": "aawsat",
-   "lang": "ar",
-   "image": "https://static.srpcdigital.com/styles/414x217/public/2026-12/1918568_0.jpeg.webp?VersionId=bOk7eoTu0U.H3eej0LmMcEOies.rfpZP",
-   "countries": [],
-   "category": "عام",
-   "id": "75f65b54185b"
-  },
-  {
    "title": "كأس الكونفدرالية.. أهلي طرابلس يسحق ديربان سيتي والجيش الملكي يخطف فوزا قاتلا",
    "link": "https://www.aljazeera.net/sport/2026/12/20/%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%83%d9%88%d9%86%d9%81%d8%af%d8%b1%d8%a7%d9%84%d9%8a%d8%a9-%d8%a3%d9%87%d9%84%d9%8a-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d9%8a%d8%b3%d8%ad%d9%82?traffic_source=rss",
-   "summary": "اكتسح أهلي طرابلس الليبي ديربان سيتي الجنوب إفريقي 5-0 ليحقق العلامة الكاملة (9 نقاط)، وخطف الجيش الملكي المغربي الفوز على عزام التنزاني بهدف قاتل.",
+   "summary": "اكتسح أهلي طرابلس الليبي ديربان سيتي الجنوب أفريقي 5-0 ليحقق العلامة الكاملة (9 نقاط)، وخطف الجيش الملكي المغربي الفوز على عزام التنزاني بهدف قاتل.",
    "published": "2026-12-19T18:36:40+00:00",
    "source": "الجزيرة نت",
    "sourceId": "aljazeera",
@@ -2876,38 +3273,6 @@
    "id": "c94222d6a6c6"
   },
   {
-   "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-   "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-   "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-   "published": "2026-12-19T18:04:30+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [
-    "الصين"
-   ],
-   "category": "ثقافة ومجتمع",
-   "title_ar": "الصين تلغي العرض الأول لفيلم \"Dune\" وسط جدل حول الأزياء المستوحاة من الدالاي لاما",
-   "summary_ar": "تظل التذاكر معروضة للبيع لإصدار الفيلم على مستوى البلاد على الرغم من إلغاء العروض المسبقة.",
-   "id": "69deebbd8cda"
-  },
-  {
-   "title": "منتخب الجيش للكيك بوكسينغ يحرز المركز الثاني في التحدي العسكري العالمي بأنطاليا",
-   "link": "https://alikhbariah.com/%d9%85%d9%86%d8%aa%d8%ae%d8%a8-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4-%d9%84%d9%84%d9%83%d9%8a%d9%83-%d8%a8%d9%88%d9%83%d8%b3%d9%8a%d9%86%d8%ba-%d9%8a%d8%ad%d8%b1%d8%b2-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2/",
-   "summary": "حل منتخبنا الوطني العسكري (نادي الجيش) للكيك بوكسينغ في المركز الثاني بالترتيب العام للتحدي العالمي العسكري الأول للعبة (CISM)، الذي استضافته مدينة أنطاليا التركية خلال الفترة من 14 إلى 20 كانون الأول الجاري، بمشاركة منتخبات 17 دولة. وجاء هذا الإنجاز بعد إحراز لاعبي المنتخب 11 ميدالية متنوعة، بواقع ذهبية واحدة و4…",
-   "published": "2026-12-19T18:03:41+00:00",
-   "source": "الإخبارية السورية",
-   "sourceId": "alikhbariah",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "تركيا"
-   ],
-   "category": "رياضة",
-   "id": "702c001d9c36"
-  },
-  {
    "title": "شبهة عمولات مخفية تلاحق برشلونة وشقيق ميسي قضائيا",
    "link": "https://www.skynewsarabia.com/sport/1912375-%D8%B4%D8%A8%D9%87%D8%A9-%D8%B9%D9%85%D9%88%D9%84%D8%A7%D8%AA-%D9%85%D8%AE%D9%81%D9%8A%D8%A9-%D8%AA%D9%84%D8%A7%D8%AD%D9%82-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%88%D8%B4%D9%82%D9%8A%D9%82-%D9%85%D9%8A%D8%B3%D9%8A-%D9%82%D8%B6%D8%A7%D8%A6%D9%8A%D8%A7",
    "summary": "فتحت النيابة العامة في برشلونة تحقيقا قضائيا جديدا بشأن شبهات تهرب ضريبي تطال النادي الكتالوني وإدارته السابقة برئاسة جوسيب ماريا بارتوميو، إلى جانب عدد من وكلاء اللاعبين، بينهم رودريغو ميسي، شقيق النجم الأرجنتيني ليونيل ميسي، على خلفية اتهامات بإخفاء عمولات وساطة مرتبطة بانتقالات اللاعبين وتجديد عقودهم، خلال عامي…",
@@ -2919,22 +3284,6 @@
    "countries": [],
    "category": "رياضة",
    "id": "4d4fbe35ecd5"
-  },
-  {
-   "title": "اليمن مباشر.. الحكومة تنفذ 1353 عملية ضد الحوثيين والتحالف يعترض صاروخا ومسيّرة بالرياض",
-   "link": "https://www.aljazeera.net/news/liveblog/2026/12/20/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%af%d9%88%d9%8a-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa?traffic_source=rss",
-   "summary": "أعلنت القوات الحكومية تنفيذ 1353 عملية استهداف ضد الحوثيين، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة، وتدمير صاروخ كروز ومسيّرة للحوثيين باتجاه منطقة الرياض.",
-   "published": "2026-12-19T18:01:00+00:00",
-   "source": "الجزيرة نت",
-   "sourceId": "aljazeera",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "السعودية",
-    "اليمن"
-   ],
-   "category": "أمن وصراعات",
-   "id": "e7d332c1b7a1"
   },
   {
    "title": "إيران مباشر.. احتراق 4 ناقلات نفط في هرمز وقلق أمريكي من تداعيات الحصار",
@@ -2951,6 +3300,22 @@
    ],
    "category": "أمن وصراعات",
    "id": "f2553bf6a2f9"
+  },
+  {
+   "title": "اليمن مباشر.. الحكومة تنفذ 1353 عملية ضد الحوثيين والتحالف يعترض صاروخا ومسيّرة بالرياض",
+   "link": "https://www.aljazeera.net/news/liveblog/2026/12/20/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%af%d9%88%d9%8a-%d8%a7%d9%86%d9%81%d8%ac%d8%a7%d8%b1%d8%a7%d8%aa?traffic_source=rss",
+   "summary": "أعلنت القوات الحكومية تنفيذ 1353 عملية استهداف ضد الحوثيين، في حين أعلن التحالف استهداف مصادر حيوية للجماعة في ميناء رأس عيسى بالحديدة، وتدمير صاروخ كروز ومسيّرة للحوثيين باتجاه منطقة الرياض.",
+   "published": "2026-12-19T18:01:00+00:00",
+   "source": "الجزيرة نت",
+   "sourceId": "aljazeera",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "السعودية",
+    "اليمن"
+   ],
+   "category": "أمن وصراعات",
+   "id": "e7d332c1b7a1"
   },
   {
    "title": "ترامب \"يستعجل\" لقاء آيزنكوت.. ملفات ساخنة على طاولة الاجتماع من إيران إلى التطبيع مع السعودية",
@@ -2985,21 +3350,6 @@
    "countries": [],
    "category": "رياضة",
    "id": "e3480e0ff7f3"
-  },
-  {
-   "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-   "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-   "summary": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-   "published": "2026-12-19T17:52:54+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [],
-   "category": "عام",
-   "title_ar": "وبينما تقوم الولايات المتحدة بتخفيض المساعدات الغذائية، تكافح الجمعيات الخيرية في عاصمتها من أجل مواكبة ذلك",
-   "summary_ar": "في جميع أنحاء الولايات المتحدة، يتلقى ملايين الأشخاص شهريًا مساعدات من أكبر برنامج للمساعدات الغذائية في البلاد.",
-   "id": "bdb3f0ffb790"
   },
   {
    "title": "ما أهمية انضمام سوريا إلى مجلس الخدمات المالية الإسلامية؟",
@@ -3198,22 +3548,6 @@
    "id": "3cceeac94faf"
   },
   {
-   "title": "الرئيس الشرع يستقبل وزير خارجية نيبال في قصر الشعب بدمشق",
-   "link": "https://alikhbariah.com/%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%b4%d8%b1%d8%b9-%d9%8a%d8%b3%d8%aa%d9%82%d8%a8%d9%84-%d9%88%d8%b2%d9%8a%d8%b1-%d8%ae%d8%a7%d8%b1%d8%ac%d9%8a%d8%a9-%d9%86%d9%8a%d8%a8%d8%a7%d9%84/",
-   "summary": "استقبل السيد الرئيس أحمد الشرع السبت 19 كانون الأول في قصر الشعب بدمشق وزير خارجية جمهورية نيبال الديمقراطية الاتحادية شيشير خانال والوفد المرافق له، بحضور وزير الخارجية والمغتربين أسعد الشيباني. وقدّم الرئيس الشرع تعازيه إلى حكومة نيبال وشعبها وأسر الجنود النيباليين الذين قضوا جراء الاعتداء الإسرائيلي الذي استهدف قوة…",
-   "published": "2026-12-19T17:30:26+00:00",
-   "source": "الإخبارية السورية",
-   "sourceId": "alikhbariah",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا",
-    "الكيان المحتل"
-   ],
-   "category": "سياسة",
-   "id": "b7be6e08a458"
-  },
-  {
    "title": "“أكسيوس”: ترامب يسعى لإحياء المفاوضات بين سوريا وإسرائيل",
    "link": "https://www.enabbaladi.net/839094/%d8%a3%d9%83%d8%b3%d9%8a%d9%88%d8%b3-%d8%aa%d8%b1%d8%a7%d9%85%d8%a8-%d9%8a%d8%b3%d8%b9%d9%89-%d9%84%d8%a5%d8%ad%d9%8a%d8%a7%d8%a1-%d8%a7%d9%84%d9%85%d9%81%d8%a7%d9%88%d8%b6%d8%a7%d8%aa-%d8%a8/",
    "summary": "يبحث الرئيس الأمريكي، دونالد ترامب، مع رئيس الوزراء الإسرائيلي، غادي آيزنكوت، استئناف المفاوضات المتوقفة بين سوريا وإسرائيل، خلال اجتماعهما المقرر […]",
@@ -3261,19 +3595,6 @@
    "id": "60d89db124cd"
   },
   {
-   "title": "سيتي وليفربول ينتصران ونيوكاسل يقسو على برنتفورد في الدوري الإنجليزي",
-   "link": "https://www.aljazeera.net/sport/2026/12/19/%d8%b3%d9%8a%d8%aa%d9%8a-%d9%88%d9%84%d9%8a%d9%81%d8%b1%d8%a8%d9%88%d9%84-%d9%8a%d9%86%d8%aa%d8%b5%d8%b1%d8%a7%d9%86-%d9%88%d9%86%d9%8a%d9%88%d9%83%d8%a7%d8%b3%d9%84-%d9%8a%d9%82%d8%b3%d9%88?traffic_source=rss",
-   "summary": "قاد هالاند وخاكبو فريقيهما مانشستر سيتي وليفربول إلى انتصارين ثمينين، في حين اكتسح نيوكاسل برنتفورد برباعية في الدوري الإنجليزي.",
-   "published": "2026-12-19T17:22:55+00:00",
-   "source": "الجزيرة نت",
-   "sourceId": "aljazeera",
-   "lang": "ar",
-   "image": "",
-   "countries": [],
-   "category": "رياضة",
-   "id": "cb50b5251d1f"
-  },
-  {
    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
@@ -3287,75 +3608,7 @@
     "أوكرانيا"
    ],
    "category": "أمن وصراعات",
-   "title_ar": "تتهم رومانيا روسيا بمهاجمة ثلاث سفن شحن في مياه دولة الناتو",
-   "summary_ar": "ويتزايد القلق في أنحاء أوروبا بشأن التحركات الروسية ضد الدول التي تدعم أوكرانيا.",
    "id": "73dd59f0bcf4"
-  },
-  {
-   "title": "Gas station explosion injures several and destroys cars in Nigeria",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-   "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-   "published": "2026-12-19T17:22:24+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [],
-   "category": "عام",
-   "title_ar": "انفجار في محطة وقود يؤدي إلى إصابة عدد من الأشخاص وتدمير سيارات في نيجيريا",
-   "summary_ar": "اندلع انفجار وحريق في محطة وقود NIPCO في لاغوس يوم السبت، مما أدى إلى إصابة ثلاثة أشخاص وإلحاق أضرار بالمركبات.",
-   "id": "95b8b1133aba"
-  },
-  {
-   "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-   "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-   "published": "2026-12-19T17:20:20+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [
-    "فلسطين",
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "title_ar": "عائلة في غزة تنعي أمها وابنتها الذين استشهدوا في الغارة الإسرائيلية",
-   "summary_ar": "قُتلت فتاة فلسطينية تبلغ من العمر 15 عامًا ووالدتها في غارة إسرائيلية على منزلهم في غزة.",
-   "id": "cf89b9c604fd"
-  },
-  {
-   "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-   "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-   "published": "2026-12-19T17:19:35+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [
-    "السعودية",
-    "اليمن"
-   ],
-   "category": "أمن وصراعات",
-   "title_ar": "ضربت ضربات جوية بقيادة السعودية صنعاء فيما استهدف الحوثيون محطات كهرباء سعودية",
-   "summary_ar": "قصفت الغارات الجوية التي تقودها السعودية مواقع في العاصمة اليمنية صنعاء، بما في ذلك منشآت الغاز، بحسب وسائل إعلام تابعة للحوثيين.",
-   "id": "def64790cf19"
-  },
-  {
-   "title": "الحكومة الأردنية: تنفيذ حكم الإعدام بحق إرهابيين الليلة",
-   "link": "https://www.aljazeera.net/news/2026/12/19/%d8%b9%d8%a7%d8%ac%d9%84-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d8%a9-%d8%a7%d9%84%d8%a3%d8%b1%d8%af%d9%86%d9%8a%d8%a9-%d8%aa%d9%86%d9%81%d9%8a%d8%b0-%d8%ad%d9%83%d9%85?traffic_source=rss",
-   "summary": "أعلنت الحكومة الأردنية أن أحكام الإعدام ستُنفَّذ الليلة بحق عدد من الضالعين في \"أعمال إرهابية\".",
-   "published": "2026-12-19T17:03:46+00:00",
-   "source": "الجزيرة نت",
-   "sourceId": "aljazeera",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "الأردن"
-   ],
-   "category": "سياسة",
-   "id": "d21e1fcaa12a"
   },
   {
    "title": "ألمانيا.. تدخل أمني نادر لترحيل عائلة عراقية من كنيسة يثير انتقادات",
@@ -3372,21 +3625,6 @@
    ],
    "category": "عام",
    "id": "03c7ad2ed5da"
-  },
-  {
-   "title": "تأهيل العمالة وتطوير سلاسل الإمداد.. اتحاد غرف التجارة يكشف أولويات النهوض بالاقتصاد",
-   "link": "https://alikhbariah.com/%d8%aa%d8%a3%d9%87%d9%8a%d9%84-%d8%a7%d9%84%d8%b9%d9%85%d8%a7%d9%84%d8%a9-%d9%88%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%b3%d9%84%d8%a7%d8%b3%d9%84-%d8%a7%d9%84%d8%a5%d9%85%d8%af%d8%a7%d8%af-%d8%a7%d8%aa/",
-   "summary": "ثمّن اتحاد غرف التجارة السورية توجهات المجلس الأعلى للتنمية الاقتصادية نحو دعم الصناعات المحلية ورفع جودة المنتج السوري وبناء هوية تجارية سورية قادرة على المنافسة داخلياً وخارجياً. وقال رئيس الاتحاد علاء العلي في تصريح لموقع الإخبارية: إن الاتحاد يؤمن بأن السياسات الإجرائية التي تجعل السوق السوري منتجاً قبل أن يكون…",
-   "published": "2026-12-19T17:00:58+00:00",
-   "source": "الإخبارية السورية",
-   "sourceId": "alikhbariah",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا"
-   ],
-   "category": "سياسة",
-   "id": "fc438568609d"
   },
   {
    "title": "تقرير: إسرائيل مستعدة للسيطرة مجددًا على قطاع غزة إذا لزم الأمر لنزع سلاح حماس",
@@ -3435,22 +3673,6 @@
    "id": "f38eacb88cf5"
   },
   {
-   "title": "نتنياهو يؤجج الشارع ضد آيزنكوت.. لماذا يخيم شبح اغتيال رابين على إسرائيل؟",
-   "link": "https://www.aljazeera.net/politics/2026/12/19/%d9%86%d8%aa%d9%86%d9%8a%d8%a7%d9%87%d9%88-%d9%8a%d8%a4%d8%ac%d8%ac-%d8%a7%d9%84%d8%b4%d8%a7%d8%b1%d8%b9-%d8%b6%d8%af-%d8%a2%d9%8a%d8%b2%d9%86%d9%83%d9%88%d8%aa-%d9%84%d9%85%d8%a7%d8%b0%d8%a7?traffic_source=rss",
-   "summary": "تستدعي احتجاجات اليمين بقيادة نتنياهو أجواء التحريض التي سبقت اغتيال إسحاق رابين في عام 1995، وسط تصاعد الاعتداءات على فلسطينيي الداخل والتشكيك في شرعية حكومة آيزنكوت لاعتمادها على أصوات العرب.",
-   "published": "2026-12-19T16:59:00+00:00",
-   "source": "الجزيرة نت",
-   "sourceId": "aljazeera",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "فلسطين",
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "id": "06727b976cfa"
-  },
-  {
    "title": "نتانياهو يدعو إلى مظاهرات جديدة ضد حكومة آيزنكوت",
    "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D9%86%D8%AA%D8%A7%D9%86%D9%8A%D8%A7%D9%87%D9%88-%D9%8A%D8%AF%D8%B9%D9%88-%D8%A5%D9%84%D9%89-%D9%85%D8%B8%D8%A7%D9%87%D8%B1%D8%A7%D8%AA-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%B6%D8%AF-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
    "summary": "وجه رئيس الوزراء الإسرائيلي السابق بنيامين نتانياهو دعوة لأنصاره للخروج في مظاهرات جديدة بتل أبيب، السبت، ضد حكومة غادي آيزنكوت، قائلا إنه سيكون حاضرا فيها. من جانبه، دعا رئيس الحكومة الجديد إلى الهدوء عقب أعمال عنف استهدفت الأقلية العربية وصحافيين خلال احتجاجات الأسابيع الماضية.",
@@ -3496,41 +3718,6 @@
    "id": "022f664f4ba8"
   },
   {
-   "title": "بالفيديو.. استقبال حافل لرونالدو في الكويت قبل نصف نهائي السوبر السعودي",
-   "link": "https://www.aljazeera.net/sport/2026/12/19/%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d8%b1%d9%88%d9%86%d8%a7%d9%84%d8%af%d9%88-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa-%d8%a7%d9%84%d8%ae%d9%84%d9%88%d8%af-%d8%a7%d9%84%d8%b3%d9%88%d8%a8%d8%b1?traffic_source=rss",
-   "summary": "بدد النجم كريستيانو رونالدو كل الشكوك حول مشاركته في كأس السوبر السعودي المقامة في الكويت، حين رافق بعثة فريقه النصر.",
-   "published": "2026-12-19T16:47:08+00:00",
-   "source": "الجزيرة نت",
-   "sourceId": "aljazeera",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "الكويت",
-    "السعودية"
-   ],
-   "category": "رياضة",
-   "id": "a9c9d4b2f699"
-  },
-  {
-   "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-   "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-   "published": "2026-12-19T16:46:55+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [
-    "فلسطين",
-    "الكيان المحتل",
-    "بريطانيا"
-   ],
-   "category": "عام",
-   "title_ar": "\"الأسرى الفلسطينيون\" يحتجون على قانون عقوبة الإعدام الإسرائيلي أمام السفارة",
-   "summary_ar": "تجمع المتظاهرون أمام سفارة إسرائيل في لندن للاحتجاج على قانون عقوبة الإعدام المعدل في إسرائيل.",
-   "id": "91012b2f93f4"
-  },
-  {
    "title": "أميركا تنفي خطط استبدال المراقبين الجويين بالذكاء الاصطناعي",
    "link": "https://www.skynewsarabia.com/technology/1912372-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%86%D9%81%D9%8A-%D8%AE%D8%B7%D8%B7-%D8%A7%D8%B3%D8%AA%D8%A8%D8%AF%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D9%8A%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
    "summary": "نفت إدارة الطيران الفيدرالية الأميركية، السبت، وجود خطط لاستبدال مراقبي الحركة الجوية بالذكاء الاصطناعي، ردا على تقرير نشرته صحيفة \"نيويورك تايمز\" بشأن مساع لإسناد بعض مهام المراقبة الجوية إلى هذه التكنولوجيا.",
@@ -3562,19 +3749,6 @@
    "id": "d3ef090716a3"
   },
   {
-   "title": "هل يحقق الذكاء الاصطناعي عوائد تبرر إنفاق 3 تريليونات دولار؟",
-   "link": "https://www.aljazeera.net/ebusiness/2026/12/19/%d9%87%d9%84-%d9%8a%d8%ad%d9%82%d9%82-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%b9%d9%88%d8%a7%d8%a6%d8%af-%d8%aa%d8%a8%d8%b1%d8%b1?traffic_source=rss",
-   "summary": "تعهدت 5 شركات تكنولوجيا كبرى بإنفاق 3 تريليونات دولار على الذكاء الاصطناعي، وسط مخاوف من تضخم الديون وصعوبة تحقيق عوائد تبرر الاستثمارات الضخمة مع اشتداد المنافسة.",
-   "published": "2026-12-19T16:34:11+00:00",
-   "source": "الجزيرة نت",
-   "sourceId": "aljazeera",
-   "lang": "ar",
-   "image": "",
-   "countries": [],
-   "category": "اقتصاد",
-   "id": "dc3d377c9ede"
-  },
-  {
    "title": "موقف محرج للاعب نيوكاسل.. خلع قميصه أمام فريقه السابق فأُلغي الهدف وتلقى إنذاراً",
    "link": "https://arabic.cnn.com/sport/article/2026/12/19/yoane-wissa-newcastle-united-brentford-match",
    "summary": "تعرض يوان ويسا، لاعب نيوكاسل يونايتد، لموقف محرج خلال مواجهة جمعت فريقه مع برينتفورد، على أرض ملعب الأخير، السبت، ضمن منافسات الجولة الـ16 من الدوري الإنجليزي الممتاز (البريميرليغ).",
@@ -3602,21 +3776,6 @@
    ],
    "category": "رياضة",
    "id": "9244da00b0ed"
-  },
-  {
-   "title": "محلل: الترامبية تتهاوى وجيه دي فانس يحاول إنقاذ الحزب الجمهوري",
-   "link": "https://www.aljazeera.net/news/2026/12/19/%d9%85%d8%ad%d9%84%d9%84-%d8%a7%d9%84%d8%aa%d8%b1%d8%a7%d9%85%d8%a8%d9%8a%d8%a9-%d8%aa%d8%aa%d9%87%d8%a7%d9%88%d9%89-%d9%88%d8%ac%d9%8a%d9%87-%d8%af%d9%8a-%d9%81%d8%a7%d9%86%d8%b3?traffic_source=rss",
-   "summary": "يرى المحلل السياسي الدكتور محمد الشرقاوي أن هيمنة الرئيس الأمريكي دونالد ترمب على الحزب الجمهوري قد انتهت بعد خسارة انتخابات التجديد النصفي وتزايد الخوف من خسارة الانتخابات الرئاسية المقبلة.",
-   "published": "2026-12-19T16:18:17+00:00",
-   "source": "الجزيرة نت",
-   "sourceId": "aljazeera",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "الولايات المتحدة"
-   ],
-   "category": "سياسة",
-   "id": "f7b3777bd648"
   },
   {
    "title": "قرار حصر التعامل بالليرة السورية.. كيف استقبله المواطنون والتجار؟",
@@ -3721,8 +3880,6 @@
     "أوكرانيا"
    ],
    "category": "أمن وصراعات",
-   "title_ar": "أعلنت أوكرانيا أنها حددت هوية المشتبه به في تفجير سيارة مفخخة في كييف أسفرت عن مقتل جنرال كبير",
-   "summary_ar": "ولم يكشف المسؤولون الأوكرانيون عن اسم الرجل الذي يريدون توجيه اتهامات غيابية له بارتكاب جرائم إرهابية.",
    "id": "f3310ff69d83"
   },
   {
@@ -3737,24 +3894,6 @@
    "countries": [],
    "category": "عام",
    "id": "25c5c0799847"
-  },
-  {
-   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-   "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-   "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-   "published": "2026-12-19T15:45:05+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [
-    "لبنان",
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "title_ar": "مقتل شخصين في غارة إسرائيلية على جنوب لبنان أثناء خروج قوات حفظ السلام التابعة للأمم المتحدة",
-   "summary_ar": "ويأتي الهجوم بينما تستعد قوات حفظ السلام التابعة للأمم المتحدة لمغادرة جنوب لبنان حيث تواصل إسرائيل احتلال الأراضي.",
-   "id": "e74593c8fbef"
   },
   {
    "title": "الحوثيون يعلنون استهداف ثلاث محطات كهرباء سعودية، ومقتل وإصابة عشرات الأشخاص في صنعاء",
@@ -3837,39 +3976,6 @@
    ],
    "category": "عام",
    "id": "4412b0724392"
-  },
-  {
-   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-   "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-   "published": "2026-12-19T15:11:58+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [
-    "فلسطين",
-    "الكيان المحتل"
-   ],
-   "category": "عام",
-   "title_ar": "القدس ديلي: إسرائيل تشدد قبضتها على الضفة الغربية المحتلة",
-   "summary_ar": "تشن القوات الإسرائيلية عملية واسعة النطاق في جميع أنحاء الضفة الغربية المحتلة، حيث تداهم البلدات وتعتقل الفلسطينيين.",
-   "id": "b162f36fd633"
-  },
-  {
-   "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-   "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-   "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-   "published": "2026-12-19T15:11:18+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [],
-   "category": "عام",
-   "title_ar": "جندي أمريكي أدين بسبب رهانات نيكولاس مادورو بوليماركت، وتمت تبرئته على آخرين",
-   "summary_ar": "يواجه غانون فان دايك عقوبة السجن لمدة تصل إلى 20 عامًا بتهمة الاحتيال عبر الإنترنت، ومن المقرر أن يصدر القاضي الفيدرالي الحكم في 25 يونيو.",
-   "id": "b9beb60728ca"
   },
   {
    "title": "فرنسا: تعبئة ضعيفة وتأهب أمني مكثف",
@@ -4038,21 +4144,6 @@
    "id": "9995e3cb2ef9"
   },
   {
-   "title": "Liverpool 2-1 Tottenham Hotspur: Premier League – as it happened",
-   "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
-   "summary": "All the updates as Liverpool provisionally move up to third with a 2-1 win at Anfield over Tottenham Hotspur.",
-   "published": "2026-12-19T14:30:00+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [],
-   "category": "رياضة",
-   "title_ar": "ليفربول 2-1 توتنهام هوتسبير: الدوري الإنجليزي الممتاز – كما حدث",
-   "summary_ar": "جميع التحديثات مع تقدم ليفربول مؤقتًا إلى المركز الثالث بفوزه 2-1 على ملعب أنفيلد على توتنهام هوتسبر.",
-   "id": "9471651c50a2"
-  },
-  {
    "title": "بعد 48 عامًا من التخرج.. أبو النصر العنتبلي يعود إلى سوريا لاستعادة شهادته",
    "link": "https://www.enabbaladi.net/838977/%d8%a8%d8%b9%d8%af-48-%d8%b9%d8%a7%d9%85%d9%8b%d8%a7-%d9%85%d9%86-%d8%a7%d9%84%d8%aa%d8%ae%d8%b1%d8%ac-%d8%a3%d8%a8%d9%88-%d8%a7%d9%84%d9%86%d8%b5%d8%b1-%d8%a7%d9%84%d8%b9%d9%86%d8%aa%d8%a8%d9%84/",
    "summary": "“هذا الكلام محصور في قلبي.. أبوح به لأول مرة أبوح، لأنه لم يبق خوف”، بهذه العبارة تحدث أبو النصر العنتبلي […]",
@@ -4066,21 +4157,6 @@
    ],
    "category": "عام",
    "id": "5d98e3ebd0be"
-  },
-  {
-   "title": "Mahjong revival: Why young Americans are trading phones for tiles",
-   "link": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
-   "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
-   "published": "2026-12-19T14:28:08+00:00",
-   "source": "Al Jazeera English",
-   "sourceId": "ajenglish",
-   "lang": "en",
-   "image": "",
-   "countries": [],
-   "category": "عام",
-   "title_ar": "إحياء لعبة Mahjong: لماذا يستبدل الشباب الأمريكي الهواتف بالبلاط",
-   "summary_ar": "يملأ اللاعبون الشباب طاولات لعبة ماهجونغ في جميع أنحاء الولايات المتحدة، قائلين إنها ذريعة جيدة للبحث والتحدث.",
-   "id": "59960395ec4b"
   },
   {
    "title": "معهد سويسري يرصد 4 عقبات هيكلية تكبّل الاستثمارات في سوريا",
@@ -4394,8 +4470,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
    "countries": [],
    "category": "عام",
-   "title_ar": "سيدني تستضيف جائزة ويليام إيرثشوت البيئية في عام 2027",
-   "summary_ar": "ويقول أمير ويلز إن المنطقة \"تقف على خط المواجهة للعديد من التحديات التي يواجهها كوكبنا\".",
    "id": "1ace05c7bc2c"
   },
   {
@@ -4490,8 +4564,6 @@
     "الصين"
    ],
    "category": "عام",
-   "title_ar": "يعتذر موزع Dune عن تعليقات مصمم الأزياء بعد إلغاء العرض الأول في الصين",
-   "summary_ar": "كما قامت دور السينما في العديد من المدن الصينية بسحب العروض المسبقة.",
    "id": "556e03c19b3e"
   },
   {
@@ -4672,22 +4744,6 @@
    ],
    "category": "عام",
    "id": "50172df73b7d"
-  },
-  {
-   "title": "من مأساة «الأندوف» إلى شراكة جديدة: مباحثات بين الشيباني وخانال في سوريا",
-   "link": "https://halabtodaytv.net/archives/292947",
-   "summary": "استقبل وزير الخارجية والمغتربين أسعد الشيباني نظيره النيبالي شيشير خانال في قصر تشرين بدمشق، في زيارة حملت دلالات سياسية وإنسانية عميقة، إذ جاءت في ظل مقتل أربعة من جنود حفظ السلام النيباليين في قصف إسرائيلي استهدف موقع قوة الأمم المتحدة لمراقبة فض الاشتباك «أندوف» جنوب سوريا، لتتحول المناسبة من لقاء دبلوماسي عادي إلى…",
-   "published": "2026-12-19T12:06:46+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا",
-    "الكيان المحتل"
-   ],
-   "category": "سياسة",
-   "id": "59b5435de21a"
   },
   {
    "title": "تكريم الباحثات عن المفقودين في سوريا.. من الاعتراف الدولي إلى كشف الحقيقة",
@@ -4987,21 +5043,6 @@
    "id": "6ee124f44325"
   },
   {
-   "title": "الموازنة الاثني عشرية في سوريا.. لماذا اعتُمدت بأثر رجعي وكيف تعمل؟",
-   "link": "https://www.syria.tv/%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B2%D9%86%D8%A9-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A-%D8%B9%D8%B4%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D8%A7%D8%B9%D8%AA%D9%8F%D9%85%D8%AF%D8%AA-%D8%A8%D8%A3%D8%AB%D8%B1-%D8%B1%D8%AC%D8%B9%D9%8A-%D9%88%D9%83%D9%8A%D9%81-%D8%AA%D8%B9%D9%85%D9%84%D8%9F",
-   "summary": "أصدر الرئيس أحمد الشرع المرسوم رقم 246 لعام 2026، القاضي باعتماد الموازنة الاثني عشرية للسنة المالية 2025، على أساس جزء من اثني عشر من اعتمادات موازنة عام 2024،",
-   "published": "2026-12-19T10:39:53+00:00",
-   "source": "تلفزيون سوريا",
-   "sourceId": "syriatv",
-   "lang": "ar",
-   "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/thumbnail-wide-1920x1080%20%288%29_1.png?itok=S4ogC0qs",
-   "countries": [
-    "سوريا"
-   ],
-   "category": "سياسة",
-   "id": "d45a94431bf7"
-  },
-  {
    "title": "الصين: جدل بشأن زي مستوحى من الدلاي لاما يرافق إلغاء العروض التمهيدية لفيلم \"دون 3\"",
    "link": "https://www.france24.com/ar/%D8%AB%D9%82%D8%A7%D9%81%D8%A9/20261219-%D8%A7%D9%84%D8%AF%D8%A7%D9%84%D8%A7%D9%8A-%D9%84%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%B6-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%8A%D8%A9-%D9%81%D9%8A%D9%84%D9%85-%D8%AF%D9%88%D9%86-%D8%A8%D9%83%D9%8A%D9%86-%D8%B3%D9%8A%D9%86%D9%85%D8%A7",
    "summary": "أُلغي العرض الأولي للجزء الثالث من فيلم الخيال العلمي الأمريكي \"دون\" في قاعات السينما الصينية، وفق ما أعلنه الحساب الرسمي للفيلم السبت، وسط تقارير إعلامية ربطت الإلغاء بجدل بشأن أحد الأزياء التي ارتداها بطله تيموتيه شالاميه، والمستلهمة من زيّ للدلاي لاما، الذي تعتبره بكين \"انفصاليا\".",
@@ -5034,37 +5075,6 @@
    "id": "007c04fcc365"
   },
   {
-   "title": "635 ألف جريمة.. تفنيد رسمي لمزاعم مضللة ضد السوريين في ألمانيا",
-   "link": "https://www.syria.tv/635-%D8%A3%D9%84%D9%81-%D8%AC%D8%B1%D9%8A%D9%85%D8%A9-%D8%AA%D9%81%D9%86%D9%8A%D8%AF-%D8%B1%D8%B3%D9%85%D9%8A-%D9%84%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D9%85%D8%B6%D9%84%D9%84%D8%A9-%D8%B6%D8%AF-%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D9%8A%D9%86-%D9%81%D9%8A-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7",
-   "summary": "دحض فريق تقصي الحقائق في وكالة الأنباء الألمانية (د ب أ) صحة أرقام متداولة على نطاق واسع عبر منصات التواصل الاجتماعي في ألمانيا، تزعم تورط السوريين",
-   "published": "2026-12-19T10:33:59+00:00",
-   "source": "تلفزيون سوريا",
-   "sourceId": "syriatv",
-   "lang": "ar",
-   "image": "https://www.syria.tv/sites/default/files/styles/article_870_490/public/2026-12/261214-99-577162-v2-w800h450_resized.jpeg?itok=rANtasmQ",
-   "countries": [
-    "سوريا",
-    "ألمانيا"
-   ],
-   "category": "صحة",
-   "id": "5e37d0a31a50"
-  },
-  {
-   "title": "آيزنكوت يدعو للهدوء ويعد بحماية الصحافيين خلال المسيرات",
-   "link": "https://www.france24.com/ar/%D9%81%D9%8A%D8%AF%D9%8A%D9%88/20261219-%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA-%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D9%87%D8%AF%D9%88%D8%A1-%D9%88%D9%8A%D8%B9%D8%AF-%D8%A8%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D9%8A%D9%8A%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA",
-   "summary": "دعا رئيس الوزراء الإسرائيلي غادي آيزنكوت الجمعة إلى التحلي بالهدوء، فيما تعهّدت حكومته الجديدة بحماية الصحافيين في البلاد، بعدما تعرض إعلاميون لمضايقات من متظاهرين يمينيين خلال الاحتجاجات الأخيرة، والتي أفادت خلالها حليفة لرئيس الوزراء السابق بنيامين نتانياهو بتعرضها لإصابة. وأوردت هيئة البث العامة الإسرائيلية \"كان\"…",
-   "published": "2026-12-19T10:31:25+00:00",
-   "source": "فرانس 24",
-   "sourceId": "france24",
-   "lang": "ar",
-   "image": "https://s.france24.com/media/display/8129f0ba-fb8d-11f1-a0be-dda51d11c6f2/w:1024/p:16x9/AR-20261219-081213-081400-CS.jpg",
-   "countries": [
-    "الكيان المحتل"
-   ],
-   "category": "سياسة",
-   "id": "5af4ea5d0269"
-  },
-  {
    "title": "رغم صموده.. اقتصاد إيران يواجه اختبارا صعبا مع تراجع عائدات النفط",
    "link": "https://www.dw.com/ar/رغم-صموده-اقتصاد-إيران-يواجه-اختبارا-صعبا-مع-تراجع-عائدات-النفط/a-80265775?maca=ara-rss-ar-all-1125-rdf",
    "summary": "رغم الحصار الأمريكي وتراجع عائدات النفط، يواصل الاقتصاد الإيراني العمل عبر الإنتاج المحلي والتجارة البرية، لكنه يواجه ضغوطا متزايدة مع انكماش النشاط الاقتصادي وارتفاع التضخم وتآكل القدرة الشرائية للمواطنين.",
@@ -5094,23 +5104,6 @@
    "id": "4f40cb4af35c"
   },
   {
-   "title": "تفكيك \"الأونروا\" مقابل خطة غزة.. \"هدية\" ترامب لآيزنكوت",
-   "link": "https://www.skynewsarabia.com/middle-east/1912334-%D8%AA%D9%81%D9%83%D9%8A%D9%83-%D8%A7%D9%84%D8%A3%D9%88%D9%86%D8%B1%D9%88%D8%A7-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%AE%D8%B7%D8%A9-%D8%BA%D8%B2%D8%A9-%D9%87%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B1%D8%A7%D9%85%D8%A8-%D9%84%D8%A2%D9%8A%D8%B2%D9%86%D9%83%D9%88%D8%AA",
-   "summary": "يدرس مجلس السلام الخاص بقطاع غزة، الذي يرأسه الرئيس الأميركي دونالد ترامب، اتخاذ خطوات لتفكيك وكالة الأمم المتحدة لإغاثة وتشغيل اللاجئين الفلسطينيين (أونروا)، في إطار تحرك يهدف إلى تقديم ما وصفته تقارير إعلامية بأنه \"هدية\" لرئيس الوزراء الإسرائيلي غادي آيزنكوت، مقابل المضي قدما في تنفيذ خطة ترامب بشأن غزة.",
-   "published": "2026-12-19T10:16:22+00:00",
-   "source": "سكاي نيوز عربية",
-   "sourceId": "skynews",
-   "lang": "ar",
-   "image": "https://images.skynewsarabia.com/images/v2/2026/01/01/1843554/95/53/1-1843554.jpg",
-   "countries": [
-    "فلسطين",
-    "الكيان المحتل",
-    "الولايات المتحدة"
-   ],
-   "category": "سياسة",
-   "id": "420aabadc15a"
-  },
-  {
    "title": "(التطبيقي): تأجيل سداد الدفعة الأولى لرسوم الطلبة المستجدين",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1FZ1RPNUY3eDVnRGtPcmtlWkloMTZCTlY2WGN6eU5Ib3YzVFMxci1SbG85cFJ3WXNSNlUwMFdRdVR0VlJ4YUd2WXkwT2lvaVRRVXpSMDhnY3pCZw?oc=5",
    "summary": "(التطبيقي): تأجيل سداد الدفعة الأولى لرسوم الطلبة المستجدين كونا",
@@ -5137,117 +5130,6 @@
    ],
    "category": "اقتصاد",
    "id": "0503b5069c66"
-  },
-  {
-   "title": "ما قصة السلاح \"الغريب\" لحماية الزيدي في جرف الصخر؟",
-   "link": "https://www.skynewsarabia.com/middle-east/1912333-%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D8%BA%D8%B1%D9%8A%D8%A8-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B2%D9%8A%D8%AF%D9%8A-%D8%AC%D8%B1%D9%81-%D8%A7%D9%84%D8%B5%D8%AE%D8%B1",
-   "summary": "أثار الظهور الأول لمنظومة تشويش إلكترونية محمولة مضادة للطائرات المسيرة في منطقة جرف الصخر، التي كانت تسيطر عليها كتائب حزب الله، خلال زيارة رئيس الوزراء العراقي علي الزيدي، ضجة واسعة وتكهنات في الأوساط الأمنية والإعلامية وعلى مواقع التواصل الاجتماعي، بشأن طبيعة هذا السلاح غريب الشكل، وسط تساؤلات حول طبيعة التهديدات…",
-   "published": "2026-12-19T09:43:59+00:00",
-   "source": "سكاي نيوز عربية",
-   "sourceId": "skynews",
-   "lang": "ar",
-   "image": "https://images.skynewsarabia.com/images/v1/2026/12/19/1912331/95/53/1-1912331.jpeg",
-   "countries": [
-    "العراق",
-    "لبنان"
-   ],
-   "category": "سياسة",
-   "id": "3f4b5d0b28d5"
-  },
-  {
-   "title": "مداخيل ماكرون تجاوزت مليون دولار منذ بدء ولايته الثانية",
-   "link": "https://www.skynewsarabia.com/world/1912332-%D9%85%D8%AF%D8%A7%D8%AE%D9%8A%D9%84-%D9%85%D8%A7%D9%83%D8%B1%D9%88%D9%86-%D8%AA%D8%AC%D8%A7%D9%88%D8%B2%D8%AA-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D8%AF%D8%A1-%D9%88%D9%84%D8%A7%D9%8A%D8%AA%D9%87-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9",
-   "summary": "أفادت الحكومة الفرنسية السبت بأن الرئيس إيمانويل ماكرون حقق مداخيل تجاوزت مليون دولار منذ بدء ولايته الثانية والأخيرة في مايو 2022.",
-   "published": "2026-12-19T09:28:39+00:00",
-   "source": "سكاي نيوز عربية",
-   "sourceId": "skynews",
-   "lang": "ar",
-   "image": "https://images.skynewsarabia.com/images/v1/2026/07/06/1879482/95/53/1-1879482.jpg",
-   "countries": [
-    "فرنسا"
-   ],
-   "category": "سياسة",
-   "id": "c37a58ed0302"
-  },
-  {
-   "title": "سلام يكشف موعد انطلاق أولى الرحلات من مطار رينيه معوض",
-   "link": "https://www.skynewsarabia.com/middle-east/1912330-%D8%B3%D9%84%D8%A7%D9%85-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D9%8A%D9%86%D9%8A%D9%87-%D9%85%D8%B9%D9%88%D8%B6",
-   "summary": "أعلن رئيس الحكومة اللبنانية نواف سلام، السبت، أن مطار رينه معوض في منطقة القليعات شمالي لبنان، سيبدأ تسيير أولى رحلاته التجارية إلى العاصمة المصرية القاهرة في 23 ديسمبر الجاري، بعد حصوله على الشهادة المطلوبة لاعتماده مطارا دوليا.",
-   "published": "2026-12-19T09:24:03+00:00",
-   "source": "سكاي نيوز عربية",
-   "sourceId": "skynews",
-   "lang": "ar",
-   "image": "https://images.skynewsarabia.com/images/v2/2026/12/19/1912329/95/53/1-1912329.jpeg",
-   "countries": [
-    "لبنان",
-    "مصر"
-   ],
-   "category": "سياسة",
-   "id": "7d0352106f3b"
-  },
-  {
-   "title": "حصر التعامل بالليرة السورية ينتقل من الدعوة إلى الإلزام",
-   "link": "https://halabtodaytv.net/archives/292944",
-   "summary": "كثفت الحكومة السورية مؤخرًا دعواتها لحصر التعامل بالليرة السورية، فيما لا يزال التعامل بالليرة التركية ساريًا في الشمال الغربي حتى اليوم، في وقت بدأت فيه قرارات إلزامية بالظهور، شملت وزارة المالية ووزارة الصناعة والتجارة الداخلية، ومصرف سوريا المركزي، ومديرية التجارة الداخلية في إدلب، وسط تساؤلات حول آلية تطبيق هذه…",
-   "published": "2026-12-19T09:21:40+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا",
-    "مصر",
-    "تركيا"
-   ],
-   "category": "سياسة",
-   "id": "91ae229a461a"
-  },
-  {
-   "title": "ولي العهد السعودي يبحث مع أمير دولة قطر مستجدات الأوضاع في المنطقة",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41LTdLa29vbmxPeFhCNGxZNURFT0pXWVQ3LUFhNHZaQmdPMUFlNjJ2QUt6VHdKbGV0d0hkQzlnZDRZM2Z3dzYtT3lKZVh2enBacmVqS2Y1S01jdw?oc=5",
-   "summary": "ولي العهد السعودي يبحث مع أمير دولة قطر مستجدات الأوضاع في المنطقة كونا",
-   "published": "2026-12-19T09:18:29+00:00",
-   "source": "كونا",
-   "sourceId": "kuna",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "السعودية",
-    "قطر"
-   ],
-   "category": "عام",
-   "id": "c5e38a45f205"
-  },
-  {
-   "title": "فيديو.. فوضى عارمة وعراك بين مئات المراهقين ببريطانيا",
-   "link": "https://www.skynewsarabia.com/varieties/1912327-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%81%D9%88%D8%B6%D9%89-%D8%B9%D8%A7%D8%B1%D9%85%D8%A9-%D9%88%D8%B9%D8%B1%D8%A7%D9%83-%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%87%D9%82%D9%8A%D9%86-%D8%A8%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A7",
-   "summary": "شهد مركز \"بلووتر\" التجاري في مقاطعة كينت البريطانية، الجمعة، أعمال شغب وفوضى واسعة شارك فيها مئات المراهقين، بالتزامن مع اليوم الأخير من الفصل الدراسي، ما دفع الشرطة إلى التدخل واعتقال ثلاثة أشخاص.",
-   "published": "2026-12-19T09:13:43+00:00",
-   "source": "سكاي نيوز عربية",
-   "sourceId": "skynews",
-   "lang": "ar",
-   "image": "https://images.skynewsarabia.com/images/v1/2026/12/19/1912326/95/53/1-1912326.jpeg",
-   "countries": [
-    "بريطانيا"
-   ],
-   "category": "أمن وصراعات",
-   "id": "b3b409b65d33"
-  },
-  {
-   "title": "السلاح والخط الأصفر والثقة.. اختبار صعب لشرطة غزة المرتقبة",
-   "link": "https://www.skynewsarabia.com/middle-east/1912324-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%A3%D8%B5%D9%81%D8%B1-%D9%88%D8%A7%D9%84%D8%AB%D9%82%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%B5%D8%B9%D8%A8-%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%BA%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%AA%D9%82%D8%A8%D8%A9",
-   "summary": "يفتح الاتفاق الذي وقعته مصر مع مجلس السلام واللجنة الوطنية لإدارة غزة بشأن تدريب قوة شرطة فلسطينية جديدة الباب أمام مرحلة مختلفة من الترتيبات الأمنية في القطاع، غير أن انتقال عناصر هذه القوة من معسكرات التدريب إلى شوارع غزة يواجه تحديات تتجاوز مسألة التأهيل الأمني.",
-   "published": "2026-12-19T09:08:57+00:00",
-   "source": "سكاي نيوز عربية",
-   "sourceId": "skynews",
-   "lang": "ar",
-   "image": "https://images.skynewsarabia.com/images/v1/2026/12/19/1912328/95/53/1-1912328.jpg",
-   "countries": [
-    "فلسطين",
-    "مصر"
-   ],
-   "category": "سياسة",
-   "id": "4619778d3a40"
   },
   {
    "title": "الأمم المتحدة.. صندوق لدعم التعافي في سوريا وفلسطين والسودان",
@@ -5343,23 +5225,6 @@
    "id": "7ecd79085896"
   },
   {
-   "title": "أسعار الذهب تتراجع مجددًا مع ارتفاع سعر الليرة",
-   "link": "https://halabtodaytv.net/archives/292942",
-   "summary": "سجل سعر صرف الليرة السورية تحسنًا ملحوظًا، اليوم السبت، مقارنة بأمس، مقابل الدولار الأمريكي وباقي العملات الأجنبية، فيما انخفضت أسعار الذهب. وبحسب بيانات البنك المركزي، فقد بلغ سعر صرف الدولار الأمريكي أمام الليرة 134 شراءً و135 مبيعًا، فيما بلغ سعر صرف اليورو 143.1 شراءً و 144.5 مبيعًا، أما الليرة التركية فقد سجّلت…",
-   "published": "2026-12-19T08:10:35+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا",
-    "تركيا",
-    "الولايات المتحدة"
-   ],
-   "category": "اقتصاد",
-   "id": "f2a0de0ef071"
-  },
-  {
    "title": "تقرير يحذّر من تداعيات خفض تمويل الصحة العالمية على الأمن الصحي في أوروبا",
    "link": "https://arabic.euronews.com/2026/12/19/global-health-funding-cuts-raise-concerns-over-europes-security-report-warns",
    "summary": "يحذّر خبراء من أن ضعف الاستثمار في رصد الأمراض والوقاية منها خارج الاتحاد الأوروبي قد يزيد من تعرضه لمخاطر صحية مستقبلية، إذ يعتمد الأمن الصحي في أوروبا على اكتشاف حالات تفشّي الأمراض واحتوائها خارج حدودها.",
@@ -5414,8 +5279,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
    "countries": [],
    "category": "عام",
-   "title_ar": "وتقول الولايات المتحدة إن آلاف اللاجئين الصوماليين قد يتم ترحيلهم",
-   "summary_ar": "وتزعم وزارة الخارجية أن اللاجئين الصوماليين يمثلون \"تهديدًا إرهابيًا مستمرًا\" للولايات المتحدة.",
    "id": "7164d5c2b63e"
   },
   {
@@ -5492,21 +5355,6 @@
    "id": "12e381cae425"
   },
   {
-   "title": "تحذير من خطر قد يحيط بالخوادم السورية",
-   "link": "https://halabtodaytv.net/archives/292939",
-   "summary": "دعا مركز أمن المعلومات الوطني في الهيئة الوطنية لخدمات تقانة المعلومات مديري الأنظمة ومشرفي الخوادم إلى تحديث إصدارات PHP المستخدمة لديهم فورًا، عقب صدور تحديثات أمنية لمعالجة ثغرات عدة، خمس منها مصنفة حرجة، وفق درجة خطورة بلغت 9.3 من 10 بحسب نظام CVSS 4.0. وقال المركز إن الثغرات المكتشفة تشمل عيوبًا أمنية في وحدة…",
-   "published": "2026-12-19T06:50:24+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا"
-   ],
-   "category": "عام",
-   "id": "280dc6d34b2f"
-  },
-  {
    "title": "خريطة التصعيد المفتوح في الشرق الأوسط.. جبهات مشتعلة من تعز وهرمز إلى لبنان وغزة",
    "link": "https://arabic.euronews.com/2026/12/19/middle-east-escalation-map-taiz-hormuz-lebanon-gaza-live-developments-war",
    "summary": "تمضي طهران في تهديداتها للسفن المخالفة للمسار الذي حدده الحرس الثوري، حيث توعدتها أنها ستخضع لرقابة استخباراتية مكثفة. وفي لبنان الرازح تحت وطأة تداعيات قرار إحالة ملف متفجرات ضهر البيدر، يبقى التوتر سيد الموقف مع مظاهرات يومية وقطع للطرقات من قبل أنصار حزب الله.",
@@ -5537,6 +5385,19 @@
    "id": "4c9450afdbbb"
   },
   {
+   "title": "Kuna News Agency",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WS1BuazNCQ0tWVkZpV0UzVTdCeHNabEgyV1NUMVMzRXI4WjkyRFVZWUk5Q2lreFBhQkRxajhMT0xSM0hJTzQ5UVQxdHZZLTJELVdlVW1taDYtZw?oc=5",
+   "summary": "Kuna News Agency كونا",
+   "published": "2026-12-19T05:53:05+00:00",
+   "source": "كونا",
+   "sourceId": "kuna",
+   "lang": "ar",
+   "image": "",
+   "countries": [],
+   "category": "عام",
+   "id": "29face84f532"
+  },
+  {
    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
@@ -5550,8 +5411,6 @@
     "أوكرانيا"
    ],
    "category": "أمن وصراعات",
-   "title_ar": "أوكرانيا تقصف الجسر الروسي المؤدي إلى شبه جزيرة القرم، بحسب روسيا",
-   "summary_ar": "وقالت وزارة النقل الروسية إن خدمات القطارات توقفت مؤقتا، لكن حجم الأضرار غير واضح.",
    "id": "448d21b92718"
   },
   {
@@ -5566,6 +5425,19 @@
    "countries": [],
    "category": "عام",
    "id": "c0156c632720"
+  },
+  {
+   "title": "Arab committee tackles environmental issues in Arab world",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9feGFtaTRkSmw5aHRSS2hNQVV3OTR2TmRyVFNrOElkLXVoYVhkWmFvbGkyRG5pY3FaRFlNODNmcXdxRTdFSjRFU3dHTTljeVpfNW1WaDJXem43QQ?oc=5",
+   "summary": "Arab committee tackles environmental issues in Arab world كونا",
+   "published": "2026-12-19T04:58:54+00:00",
+   "source": "كونا",
+   "sourceId": "kuna",
+   "lang": "ar",
+   "image": "",
+   "countries": [],
+   "category": "عام",
+   "id": "dc37a8937326"
   },
   {
    "title": "Kuwait gov't does not attend parliament's session - speaker",
@@ -5583,19 +5455,17 @@
    "id": "7f9ddba35c3c"
   },
   {
-   "title": "Kuwait oil price down 13 cents, stands at USD 70.01 pb",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XdVlKeV84dUF0MEpwNXJEdW4yWEtwZlBpZ0tIZUhrQmZ6c0hNY1Vob3NFbnF6NTlJWWdFZE5wZ2hzVzI4Q29EalktV3NCSDlVN1NIWUxwOHFWQQ?oc=5",
-   "summary": "Kuwait oil price down 13 cents, stands at USD 70.01 pb كونا",
-   "published": "2026-12-19T04:49:23+00:00",
+   "title": "مسؤولة أوروبية: وزراء دفاع الاتحاد يبحثون تعزيز مساهمة أوروبا في (ناتو) الأسبوع المقبل",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lNWExMENVT0VaUWxsTG4xcU1QR0xCeDFscGpDVXpiYlM3NHFMYzZDcUQ4Zms4UHpzQU5fb28tVHdHcUQ0UzlZZm9BbzZDUmRQMEp2SzBBcWczZw?oc=5",
+   "summary": "مسؤولة أوروبية: وزراء دفاع الاتحاد يبحثون تعزيز مساهمة أوروبا في (ناتو) الأسبوع المقبل كونا",
+   "published": "2026-12-19T04:54:52+00:00",
    "source": "كونا",
    "sourceId": "kuna",
    "lang": "ar",
    "image": "",
-   "countries": [
-    "الكويت"
-   ],
-   "category": "اقتصاد",
-   "id": "93c3941e1b77"
+   "countries": [],
+   "category": "عام",
+   "id": "ade08ddab006"
   },
   {
    "title": "Fiji extends state of disaster as El Niño fuels severe drought",
@@ -5608,8 +5478,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e4d/live/5a9eb7f0-fb51-11f1-99a4-bff8334eb232.jpg",
    "countries": [],
    "category": "عام",
-   "title_ar": "فيجي تمدد حالة الكارثة حيث تؤدي ظاهرة النينيو إلى تفاقم الجفاف الشديد",
-   "summary_ar": "كما أن إمدادات المياه مهددة أيضاً، حيث وصل أكثر من 65% من المصادر الخاضعة للمراقبة في البلاد إلى مستويات حرجة.",
    "id": "02f283df8609"
   },
   {
@@ -5639,6 +5507,21 @@
    "countries": [],
    "category": "عام",
    "id": "deabdaee6747"
+  },
+  {
+   "title": "Top Kuwait legislator hosts Poland FM",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VNGI3QlFkbWZFZjZRQjktbHRJbUtsSEdXSGROYnptT2xxdzZiY0plUGEzQWk4Y1U2MWlUaWt3MUVrUjMzUlRjZ0k4b3p6WGhNWHNZNVVtcVJDUQ?oc=5",
+   "summary": "Top Kuwait legislator hosts Poland FM كونا",
+   "published": "2026-12-19T03:57:59+00:00",
+   "source": "كونا",
+   "sourceId": "kuna",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "الكويت"
+   ],
+   "category": "عام",
+   "id": "3a30d970d15b"
   },
   {
    "title": "وزير الشؤون تتفقد جمعيات تعاونية في محافظة مبارك الكبير وتؤكد وفرة السلع واستقرار الأوضاع",
@@ -5697,19 +5580,6 @@
    "id": "0abeacccbc79"
   },
   {
-   "title": "Briefing of KUNA main news for Wednesday until 00:00 GMT",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rMklBXzlHeE9rbmFUbFhiOUNsS29TcENtZjdEalpKNHdwZkoyMVRpY2lGUFVqMXVUNGlvcnpEYWlYZEJvaVRyQ19zb29kb0NzUUpZU0JPVXRvQQ?oc=5",
-   "summary": "Briefing of KUNA main news for Wednesday until 00:00 GMT كونا",
-   "published": "2026-12-19T02:25:35+00:00",
-   "source": "كونا",
-   "sourceId": "kuna",
-   "lang": "ar",
-   "image": "",
-   "countries": [],
-   "category": "عام",
-   "id": "7354915b20cb"
-  },
-  {
    "title": "KUNA main news for Wednesday May 9, 2019",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1STHdYeWhrZXVaLUFEVlFvc1MtY1VKaWJpQ1dVR29reFMzZ050Smtvd3h5RXFCZGN5M2dhR1BYY2tZRFJET3ljX3JEQlM2MWtsWEdablB4amRUdw?oc=5",
    "summary": "KUNA main news for Wednesday May 9, 2019 كونا",
@@ -5723,19 +5593,6 @@
    "id": "570717e04a24"
   },
   {
-   "title": "(التربية) تنظم ورشة عمل افتراضية بالتعاون مع منظمة التعاون والتنمية الاقتصادية",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyRWZTalcyTWlFcFEwdUNwNlp5d0R6MTJ1cnNZU1FuQm5qWlZBODIwOVNUTTRGeGxfOXgtbWRxWkEwU3ZMeVNMZmtENmdXY3l3Q19wVmRRaFgwZw?oc=5",
-   "summary": "(التربية) تنظم ورشة عمل افتراضية بالتعاون مع منظمة التعاون والتنمية الاقتصادية كونا",
-   "published": "2026-12-19T02:16:58+00:00",
-   "source": "كونا",
-   "sourceId": "kuna",
-   "lang": "ar",
-   "image": "",
-   "countries": [],
-   "category": "اقتصاد",
-   "id": "a37bab951f2e"
-  },
-  {
    "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
@@ -5746,9 +5603,22 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848a/live/a4a402f0-f1b6-11f1-b2d7-bbd195328efc.jpg",
    "countries": [],
    "category": "عام",
-   "title_ar": "كيف انهارت طفرة السياحة \"الحافية القدمين\" في تولوم",
-   "summary_ar": "توافد جيل الألفية على مكان قضاء العطلات المكسيكي خلال كوفيد، لكن السكان المحليين يقولون إن تراجع عدد الزوار قد يساعد تولوم على العودة إلى جذورها.",
    "id": "a7c03640bc72"
+  },
+  {
+   "title": "Kuwait oil up by 81 cents to USD 84.40 pb",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YdkFGSmZYdkgzRVBrY29kRk01MHRkQ2llX2ZEWmFra2l4cDVfX25md2tQSDNpNVJrZUg2V1NibTV1bUNIMWtiQVl6Uko2Y3MyTVNDT1o4RDQ0UQ?oc=5",
+   "summary": "Kuwait oil up by 81 cents to USD 84.40 pb كونا",
+   "published": "2026-12-19T01:48:42+00:00",
+   "source": "كونا",
+   "sourceId": "kuna",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "الكويت"
+   ],
+   "category": "اقتصاد",
+   "id": "850c2998a68d"
   },
   {
    "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
@@ -5763,8 +5633,6 @@
     "فرنسا"
    ],
    "category": "عام",
-   "title_ar": "أصنع ملابس مزعجة وشائكة من الأدوات التي استخدمتها عندما كنت طفلاً عاملاً",
-   "summary_ar": "عرض عباس مانديغار أعماله في أسبوع الموضة في باريس هذا العام، بعد أن هرب من الفقر عندما كان طفلاً.",
    "id": "8588cf27e321"
   },
   {
@@ -5779,21 +5647,6 @@
    "countries": [],
    "category": "عام",
    "id": "dec79387c644"
-  },
-  {
-   "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-   "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-   "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-   "published": "2026-12-19T00:28:59+00:00",
-   "source": "BBC World",
-   "sourceId": "bbcworld",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7bf1/live/2e6c55f0-fb85-11f1-b462-6bbda1ac84cb.png",
-   "countries": [],
-   "category": "سياسة",
-   "title_ar": "\"أشعر وكأنني متسول\" - العبء المالي الذي يواجهه مرضى السرطان في كينيا",
-   "summary_ar": "ومن شأن التوصل إلى اتفاق لتوفير أدوية أرخص أن يساعد بعض المرضى، لكن الخبراء يقولون إن هذا لا يكفي.",
-   "id": "1a2bf36669fc"
   },
   {
    "title": "KUNA main news for Monday, August 22, 2022",
@@ -5847,8 +5700,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69fb/live/b1d01980-fb40-11f1-857b-116d6e26972c.jpg",
    "countries": [],
    "category": "صحة",
-   "title_ar": "شهادة عاطفية واعتذار: داخل الحكم على لويجي مانجيوني",
-   "summary_ar": "حُكم على لويجي مانجيوني بالسجن لأكثر من 35 عامًا بعد اعترافه بقتل مدير الرعاية الصحية بريان طومسون في نيويورك عام 2024.",
    "id": "6696af87b6b8"
   },
   {
@@ -5862,26 +5713,7 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
    "countries": [],
    "category": "عام",
-   "title_ar": "أدين جندي أمريكي بتهمة الاحتيال عبر الإنترنت في رهان بقيمة 400 ألف دولار على الإطاحة بمادورو",
-   "summary_ar": "تمت تبرئة غانون كين فان دايك من أربع تهم أخرى، بما في ذلك استخدام معلومات سرية بشكل غير قانوني للمراهنة على القبض على الزعيم الفنزويلي.",
    "id": "bb4497eee69f"
-  },
-  {
-   "title": "A little boy's thank you letter takes this Indian film to Oscars",
-   "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
-   "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-   "published": "2026-12-19T00:01:55+00:00",
-   "source": "BBC World",
-   "sourceId": "bbcworld",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e8e/live/6ab39f90-fab4-11f1-83aa-1be806eb3ef7.jpg",
-   "countries": [
-    "الهند"
-   ],
-   "category": "ثقافة ومجتمع",
-   "title_ar": "رسالة شكر من طفل صغير تنقل هذا الفيلم الهندي إلى حفل توزيع جوائز الأوسكار",
-   "summary_ar": "الطفل البالغ من العمر 10 سنوات في مدرسة داخلية صارمة في قرية نائية في لاداخ يكافح من أجل الكتابة إلى كفلاءه الإسبان.",
-   "id": "e85856618511"
   },
   {
    "title": "Social Affairs Min. discusses coo. with Tanzanian Amb.",
@@ -5927,19 +5759,6 @@
    "id": "9033af8dfd98"
   },
   {
-   "title": "Kuna News Agency",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14dnBsa1lDejZXbWtielVsZHNCSE90bjJrUzREeEhIbWNjX2F1THZULVdDd2Q1YzBzWUNwMmNfVnh2TTJUZi12ZU56MldJYTc0SmlSbjNiVWc3UQ?oc=5",
-   "summary": "Kuna News Agency كونا",
-   "published": "2026-12-18T23:24:19+00:00",
-   "source": "كونا",
-   "sourceId": "kuna",
-   "lang": "ar",
-   "image": "",
-   "countries": [],
-   "category": "عام",
-   "id": "3457c674e4ec"
-  },
-  {
    "title": "KUNA main news for Thursday, July 20, 2017",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CM1JZWTdpQ19LZ05OZC1sVjFZSlFfOFZlUTUtb2xDUWFHbGlBanFQbVg4Ukk4cEliUUZueWZwdHpmSnNaZHlWZzBadmc5YkFvUWVNVmxSeXJlZw?oc=5",
    "summary": "KUNA main news for Thursday, July 20, 2017 كونا",
@@ -5978,8 +5797,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
    "countries": [],
    "category": "عام",
-   "title_ar": "سُجن الناشط جوشوا وونغ لمدة 10 سنوات، ويقول أصدقاؤه إنه قلق من نسيانه",
-   "summary_ar": "أصبحت رسائل الناشط جوشوا وونغ من هونج كونج إلى الأصدقاء وسيلة للتمسك بالمدينة مع توقف عالمه.",
    "id": "00ec6c16fb59"
   },
   {
@@ -6117,6 +5934,22 @@
    ],
    "category": "أمن وصراعات",
    "id": "99decc6d5de6"
+  },
+  {
+   "title": "قائد القوات الأمريكية: الحصار أوقف التجارة البحرية الإيرانية بالكامل",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5WkRtY0JnQ1duWjh3YmlnU1FHN0k2TWR6dWg4eHloSklPZlNxUW0yRDlsZGZiem16RUhqSFI2OEF4YWtMNkhpWmR0cUdsSXgxMkpPdGFLZHBpZw?oc=5",
+   "summary": "قائد القوات الأمريكية: الحصار أوقف التجارة البحرية الإيرانية بالكامل كونا",
+   "published": "2026-12-18T20:00:03+00:00",
+   "source": "كونا",
+   "sourceId": "kuna",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "إيران",
+    "الولايات المتحدة"
+   ],
+   "category": "عام",
+   "id": "a5ba459ae533"
   },
   {
    "title": "بعلبكي في بلا قيود: الأوركسترا الوطنية اللبنانية لديها جمهور",
@@ -6313,9 +6146,9 @@
   },
   {
    "title": "سوريا ترسل طلبة للتدريب العسكري في أنقرة والدوحة وموسكو",
-   "link": "https://halabtodaytv.net/archives/292934",
-   "summary": "تستعد ثلاث مجموعات من الطلبة الضباط السوريين للمغادرة خارج البلاد من أجل المشاركة بدورات عسكرية في موسكو وأنقرة والدوحة، في خطوة تعكس توجهًا لتطوير كفاءات الجيش السوري وإعادة بناء مؤسساته، وتوزيع الشراكات العسكرية على أكثر من محور إقليمي ودولي. يأتي ذلك عقب إعلان إدارة الإعلام والاتصال في وزارة الدفاع قرب انطلاق سلسلة…",
-   "published": "2026-12-18T17:08:06+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mTXY4dEowb05vYzJORXlPTlZsS2FhRXBZMEpyTWRtTlZaeWdneXI3alJiOWVOd1dJQmNIRjV6STVza3JuMVZEUkxiSUhGRXpXaHc?oc=5",
+   "summary": "سوريا ترسل طلبة للتدريب العسكري في أنقرة والدوحة وموسكو halabtodaytv.net",
+   "published": "2026-12-18T17:25:35+00:00",
    "source": "حلب اليوم",
    "sourceId": "halabtoday",
    "lang": "ar",
@@ -6326,8 +6159,8 @@
     "تركيا",
     "روسيا"
    ],
-   "category": "أمن وصراعات",
-   "id": "3c885d83db2d"
+   "category": "عام",
+   "id": "943eba826f30"
   },
   {
    "title": "طالب بلا دراسة.. الذكاء الاصطناعي يحصل على شهادة جامعية!",
@@ -6357,22 +6190,6 @@
    ],
    "category": "أمن وصراعات",
    "id": "9f531d2478d8"
-  },
-  {
-   "title": "سوريا ترحب ببيان دولي يرفض استهداف حفظ السلام",
-   "link": "https://halabtodaytv.net/archives/292929",
-   "summary": "رحبت سوريا بموقف 83 دولة ومنظمة دولية أدانت الاعتداء الإسرائيلي على موقع قوة الأمم المتحدة لمراقبة فض الاشتباك «أندوف» قرب جبل الشيخ جنوبي سوريا، والذي أدى إلى مقتل أربعة من أفراد قوات حفظ السلام النيباليين، مؤكدة أن هذا الموقف يعكس رفضًا دوليًا واسعًا للاعتداءات الإسرائيلية وحرصًا على أمن المنطقة واستقرارها. وقالت…",
-   "published": "2026-12-18T16:54:30+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا",
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "id": "624d0cc2a290"
   },
   {
    "title": "بعد قصف إسرائيل موقعًا أمميًا جنوبي سوريا.. وزير خارجية نيبال في جولة عاجلة بين دمشق وتل أبيب",
@@ -6478,9 +6295,22 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55d/live/8c562e00-faec-11f1-b462-6bbda1ac84cb.jpg",
    "countries": [],
    "category": "ثقافة ومجتمع",
-   "title_ar": "يستمتع المشجعون الأمريكيون بفيلم \"Dunesday\" حيث يتم إصدار الأفلام الرائجة في نفس اليوم",
-   "summary_ar": "تدور المواجهة في شباك التذاكر بين Avengers: Doomsday ضد Dune: Part Three، في صراع يذكرنا بفيلم Barbenheimer لعام 2023.",
    "id": "82315bd13a56"
+  },
+  {
+   "title": "6541654654 | Halab Today TV قناة حلب اليوم % %",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40VDBjQWxVeFJDQzdKVlI3OF9OYkFaM2hMSW50SEFRNXBYenUxUEZrTVVkenpvLTZWVkU5ZjUxeGhSd2JlYkRva2J2ZlJCVmhQY2hSNml6dDYyZjlSa3ZOZWN2b0M0cEk2QjhrbDlYOA?oc=5",
+   "summary": "6541654654 | Halab Today TV قناة حلب اليوم % % halabtodaytv.net",
+   "published": "2026-12-18T14:18:45+00:00",
+   "source": "حلب اليوم",
+   "sourceId": "halabtoday",
+   "lang": "ar",
+   "image": "",
+   "countries": [
+    "سوريا"
+   ],
+   "category": "عام",
+   "id": "8ff9e394d990"
   },
   {
    "title": "حزب \"البديل\" يربك المشهد الإعلامي الألماني بإلغاء اتفاقيات حكومية",
@@ -6528,52 +6358,19 @@
    "id": "ad208407099f"
   },
   {
-   "title": "تراجع أسعار النفط بعد مكاسب أسبوعية",
-   "link": "https://halabtodaytv.net/archives/292927",
-   "summary": "تراجعت أسعار النفط اليوم الجمعة، لكن الخامين القياسيين يتجهان لتحقيق مكاسب بنحو خمسة بالمئة خلال الأسبوع، إذ أدى تصاعد الهجمات الإيرانية على ناقلات النفط في الشرق الأوسط إلى تجدد المخاوف إزاء اضطراب الإمدادات، في وقت رجّح فيه بنك «غولدمان ساكس» استمرار ارتفاع تكاليف شحن النفط حتى انتهاء الحرب بين الولايات المتحدة…",
-   "published": "2026-12-18T10:31:42+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
+   "title": "(الكويتية لنفط الخليج): عمليات الوفرة المشتركة حققت إنجازا بتحويل تردد الطاقة الكهربائية إلى 60 هرتز",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NazBpcWRhS0xXRTdxZ0tSZjVpVnM5Tnp2OXZwUU8zZlBRZk1LWGhxVEZQUHJlNUhwNk5QNmFIS2YyZDVlaW1tZ2N2b0hsdXpMNXJWWGpuSllXUQ?oc=5",
+   "summary": "(الكويتية لنفط الخليج): عمليات الوفرة المشتركة حققت إنجازا بتحويل تردد الطاقة الكهربائية إلى 60 هرتز كونا",
+   "published": "2026-12-18T08:50:34+00:00",
+   "source": "كونا",
+   "sourceId": "kuna",
    "lang": "ar",
    "image": "",
    "countries": [
-    "إيران",
-    "الولايات المتحدة"
+    "الكويت"
    ],
-   "category": "أمن وصراعات",
-   "id": "8ec1188699a7"
-  },
-  {
-   "title": "غضب نيبالي بعد مقتل جنود من حفظ السلام في سوريا واحتجاجات أمام السفارة الإسرائيلية",
-   "link": "https://halabtodaytv.net/archives/292924",
-   "summary": "تظاهر عشرات النيباليين أمام سفارة الاحتلال الإسرائيلي في كاتماندو، اليوم الجمعة، بعد يومين من قصف مدفعي إسرائيلي أسفر عن مقتل أربعة من مواطني الدولة الواقعة في جبال الهيمالايا كانوا ضمن قوات حفظ السلام التابعة للأمم المتحدة في جنوب سوريا، في حادثة تُعد الأبرز من نوعها ضد قوات «الأندوف» منذ عقود، وتثير غضبًا دوليًا…",
-   "published": "2026-12-18T08:41:06+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا",
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "id": "2f24f40e7953"
-  },
-  {
-   "title": "مباحثات سورية – روسية لمعالجة الملفات العالقة",
-   "link": "https://halabtodaytv.net/archives/292921",
-   "summary": "بحث مستشار الشؤون الأفرو-آسيوية في وزارة الخارجية والمغتربين محمد الجفال، مع السفير الروسي بدمشق دميتري دوغادكين، اليوم الجمعة، مسار العلاقات الثنائية وسبل تطويرها في مختلف المجالات، في لقاء تطرق إلى «الملفات العالقة». وقالت وزارة الخارجية والمغتربين إن اللقاء تناول تطورات العلاقات المشتركة بين البلدين، إلى جانب بحث…",
-   "published": "2026-12-18T08:27:14+00:00",
-   "source": "حلب اليوم",
-   "sourceId": "halabtoday",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "سوريا",
-    "روسيا"
-   ],
-   "category": "سياسة",
-   "id": "cfa1d5395c7d"
+   "category": "اقتصاد",
+   "id": "511015b1c9f0"
   },
   {
    "title": "Lancement du principal colloque du 29e Festival culturel d’Al-Qurain",
@@ -6645,34 +6442,6 @@
    "countries": [],
    "category": "اقتصاد",
    "id": "925e2accd26b"
-  },
-  {
-   "title": "(يونيفيل) تطالب جيش الاحتلال الإسرائيلي بضمان سلامة قواتها وحرية حركة دورياتها",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mcV9VQ2JWRl9yM1VmRktpT3E0ZjZQWl9XaFd4WkwtUUlqTW1Sc0xzVV9pQkJXVnU3cGcxN0pyb2NhNG5qWVZwdGVleW91cjRyZksxQkRROWFmdw?oc=5",
-   "summary": "(يونيفيل) تطالب جيش الاحتلال الإسرائيلي بضمان سلامة قواتها وحرية حركة دورياتها كونا",
-   "published": "2026-12-18T02:41:33+00:00",
-   "source": "كونا",
-   "sourceId": "kuna",
-   "lang": "ar",
-   "image": "",
-   "countries": [
-    "الكيان المحتل"
-   ],
-   "category": "أمن وصراعات",
-   "id": "68011164c25c"
-  },
-  {
-   "title": "إسبانيا تستقبل 53115 مهاجرا غير نظامي في 2026 بزيادة تقارب 48 في المئة",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WSGM2VFE5eF9XMXpnSHpWZi1XTnBsbWRSc1h4S1pPUHo5OVhKOU1jV1kzaFprdVZBYjBkNmc5bVRiRE1USWp2MEFfc3VXTG1yVm4xR0ExdFl1QQ?oc=5",
-   "summary": "إسبانيا تستقبل 53115 مهاجرا غير نظامي في 2026 بزيادة تقارب 48 في المئة كونا",
-   "published": "2026-12-18T00:27:16+00:00",
-   "source": "كونا",
-   "sourceId": "kuna",
-   "lang": "ar",
-   "image": "",
-   "countries": [],
-   "category": "عام",
-   "id": "9e18671cc535"
   }
  ]
 }
